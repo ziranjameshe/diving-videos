@@ -1,0 +1,770 @@
+{
+    "album_tree": {
+        "nodes": [
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817703446.040833_676821796010648.MP4",
+                "name": "817703446.040833_676821796010648.MP4",
+                "node_uuid": "42562745-a17e-4086-a0f6-e4758e9b6a09",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817694848.481118_92181796002051.MP4",
+                "name": "817694848.481118_92181796002051.MP4",
+                "node_uuid": "2dbcee5b-7e25-468b-9ad3-778387919cab",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817697596.715294_756871796004799.MP4",
+                "name": "817697596.715294_756871796004799.MP4",
+                "node_uuid": "d4d6b1ae-1583-46a0-beb6-0d60c7193157",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4040 copy.jpg",
+                "name": "IMG_4040 copy.jpg",
+                "node_uuid": "bf84246c-db5f-4fb3-b182-56fad0eb559a",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4042.MOV",
+                "name": "IMG_4042.MOV",
+                "node_uuid": "950e4094-bc2e-40c9-abe9-82bbf64a0adf",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4038 copy.jpg",
+                "name": "IMG_4038 copy.jpg",
+                "node_uuid": "f0cc659d-4d9f-4c71-84cd-4f62bfc16f08",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817703019.571958_507331796010221.MP4",
+                "name": "817703019.571958_507331796010221.MP4",
+                "node_uuid": "348ec164-9e70-480b-a632-f7c57ffcf70a",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817698925.859173_1004111796006129.MP4",
+                "name": "817698925.859173_1004111796006129.MP4",
+                "node_uuid": "7aacc58d-3334-4b2f-92f0-b28a3f6f89c0",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817696963.963602_521701796004166.MP4",
+                "name": "817696963.963602_521701796004166.MP4",
+                "node_uuid": "2d48a712-005d-4b8c-9b86-c7aef57bd628",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817697033.013495_661001796004235.MP4",
+                "name": "817697033.013495_661001796004235.MP4",
+                "node_uuid": "c99b99f4-d918-48de-b6bc-20322b550927",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817698893.229265_983211796006095.MP4",
+                "name": "817698893.229265_983211796006095.MP4",
+                "node_uuid": "e93cc610-a12f-4f75-8105-dff3f0498f06",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817698704.028174_971871796005906.MP4",
+                "name": "817698704.028174_971871796005906.MP4",
+                "node_uuid": "a86f1e9d-2eb1-4b60-952f-24c2177242a5",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817695132.84234_234161796002335.MP4",
+                "name": "817695132.84234_234161796002335.MP4",
+                "node_uuid": "bcbb22ec-0d1e-45db-9608-78872bca4af3",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817697948.041384_875981796005150.MP4",
+                "name": "817697948.041384_875981796005150.MP4",
+                "node_uuid": "e82879fe-5ace-4518-a587-7fedd7eb6a6b",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817698258.287544_920491796005461.MP4",
+                "name": "817698258.287544_920491796005461.MP4",
+                "node_uuid": "b405de38-61e0-4b19-adc8-69a32005e14d",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817695051.922584_182581796002254.MP4",
+                "name": "817695051.922584_182581796002254.MP4",
+                "node_uuid": "42a94875-9e0c-4ad3-9623-182ef248ed33",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817698991.565484_1016911796006194.MP4",
+                "name": "817698991.565484_1016911796006194.MP4",
+                "node_uuid": "ab8b69e0-0cae-4d39-9955-3836b5268181",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817702291.125739_201141796009494.MP4",
+                "name": "817702291.125739_201141796009494.MP4",
+                "node_uuid": "9b8a0c0a-3606-4d57-a5a9-969465cebe66",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/ScreenRecording_12-01-2026 00-39-39_1.MP4",
+                "name": "ScreenRecording_12-01-2026 00-39-39_1.MP4",
+                "node_uuid": "8ff7c20d-4fd7-43eb-8a0a-b5770e2774cf",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4047 copy.jpg",
+                "name": "IMG_4047 copy.jpg",
+                "node_uuid": "f5b8cda8-a9b8-4b0b-a414-ec25076ac64a",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817699091.366796_1096681796006293.MP4",
+                "name": "817699091.366796_1096681796006293.MP4",
+                "node_uuid": "3fe628a9-3786-4cc3-9458-121eee4efe3a",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/VID_20261107_083419_023.mp4",
+                "name": "VID_023.mp4",
+                "node_uuid": "ab5a9e45-7f1b-4ec1-8851-a6d88a57a5b7",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817703128.363134_588861796010331.MP4",
+                "name": "817703128.363134_588861796010331.MP4",
+                "node_uuid": "8337ccb0-a945-486b-ab42-5bba0f02aa40",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4045.MOV",
+                "name": "IMG_4045.MOV",
+                "node_uuid": "7b0725e3-36df-44f2-815f-8f30c3e37be3",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817696405.355598_414611796003607.MP4",
+                "name": "817696405.355598_414611796003607.MP4",
+                "node_uuid": "62e103eb-c3c1-45a2-bfc8-71359777cb4c",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817697367.265272_720131796004570.MP4",
+                "name": "817697367.265272_720131796004570.MP4",
+                "node_uuid": "b28a589d-17ec-4440-b0b4-d54171422b17",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817702665.459528_379141796009867.MP4",
+                "name": "817702665.459528_379141796009867.MP4",
+                "node_uuid": "a177a3b1-df81-4879-84b1-2bc268617493",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817697807.413193_817061796005010.MP4",
+                "name": "817697807.413193_817061796005010.MP4",
+                "node_uuid": "ddc3f21b-3121-4c06-9673-cc1937379438",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817696981.770774_581341796004184.MP4",
+                "name": "817696981.770774_581341796004184.MP4",
+                "node_uuid": "2fc35bb6-0f7c-4114-9171-291a29c7c206",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817695212.450042_263621796002414.MP4",
+                "name": "817695212.450042_263621796002414.MP4",
+                "node_uuid": "7ca97d57-9308-436d-bb7d-1adf9b9d23e8",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4039 copy.jpg",
+                "name": "IMG_4039 copy.jpg",
+                "node_uuid": "111b83ff-5171-4c9e-8fcd-3473ceb40baa",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817696244.426017_389481796003447.MP4",
+                "name": "817696244.426017_389481796003447.MP4",
+                "node_uuid": "d1ee997c-3442-4f83-ba80-8c91988dd981",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817697303.631279_693331796004506.MP4",
+                "name": "817697303.631279_693331796004506.MP4",
+                "node_uuid": "a17fef50-877d-4b65-b3f4-447b2e311da9",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817702857.115341_471531796010059.MP4",
+                "name": "817702857.115341_471531796010059.MP4",
+                "node_uuid": "0ea7f3ac-cd77-4a3f-b42a-f6197b1e0e36",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4044.MOV",
+                "name": "IMG_4044.MOV",
+                "node_uuid": "ea09c43a-4c99-4660-adf7-b1b1d63cac1d",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817698059.763327_882061796005262.MP4",
+                "name": "817698059.763327_882061796005262.MP4",
+                "node_uuid": "c8c91a6e-5595-4e84-9123-dbb11f7da866",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817703745.588439_732381796010948.MP4",
+                "name": "817703745.588439_732381796010948.MP4",
+                "node_uuid": "18ee4d3e-424a-486c-9a30-007c10c5058a",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817697718.606978_785941796004921.MP4",
+                "name": "817697718.606978_785941796004921.MP4",
+                "node_uuid": "4eb76d5d-398c-4f0a-81cc-c76731cdcefe",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4046.MOV",
+                "name": "IMG_4046.MOV",
+                "node_uuid": "c2d5a30c-ef89-4704-b914-a10b25b7b4bd",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817696789.034332_441051796003991.MP4",
+                "name": "817696789.034332_441051796003991.MP4",
+                "node_uuid": "6d28230c-47ef-42d2-9629-dc7ecd805646",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817703244.852363_639461796010447.MP4",
+                "name": "817703244.852363_639461796010447.MP4",
+                "node_uuid": "3ca54938-ef2f-492c-be09-31958e1b4523",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817702495.747656_335621796009698.MP4",
+                "name": "817702495.747656_335621796009698.MP4",
+                "node_uuid": "4ff909bc-a25b-4156-8503-4bff61f7b53e",
+                "parent_uuid": "",
+                "type": "Footage"
+            }
+        ],
+        "root_uuids": [
+            "2dbcee5b-7e25-468b-9ad3-778387919cab",
+            "42a94875-9e0c-4ad3-9623-182ef248ed33",
+            "bcbb22ec-0d1e-45db-9608-78872bca4af3",
+            "7ca97d57-9308-436d-bb7d-1adf9b9d23e8",
+            "d1ee997c-3442-4f83-ba80-8c91988dd981",
+            "62e103eb-c3c1-45a2-bfc8-71359777cb4c",
+            "6d28230c-47ef-42d2-9629-dc7ecd805646",
+            "2d48a712-005d-4b8c-9b86-c7aef57bd628",
+            "2fc35bb6-0f7c-4114-9171-291a29c7c206",
+            "c99b99f4-d918-48de-b6bc-20322b550927",
+            "a17fef50-877d-4b65-b3f4-447b2e311da9",
+            "b28a589d-17ec-4440-b0b4-d54171422b17",
+            "d4d6b1ae-1583-46a0-beb6-0d60c7193157",
+            "4eb76d5d-398c-4f0a-81cc-c76731cdcefe",
+            "ddc3f21b-3121-4c06-9673-cc1937379438",
+            "e82879fe-5ace-4518-a587-7fedd7eb6a6b",
+            "c8c91a6e-5595-4e84-9123-dbb11f7da866",
+            "b405de38-61e0-4b19-adc8-69a32005e14d",
+            "a86f1e9d-2eb1-4b60-952f-24c2177242a5",
+            "e93cc610-a12f-4f75-8105-dff3f0498f06",
+            "7aacc58d-3334-4b2f-92f0-b28a3f6f89c0",
+            "ab8b69e0-0cae-4d39-9955-3836b5268181",
+            "3fe628a9-3786-4cc3-9458-121eee4efe3a",
+            "9b8a0c0a-3606-4d57-a5a9-969465cebe66",
+            "4ff909bc-a25b-4156-8503-4bff61f7b53e",
+            "a177a3b1-df81-4879-84b1-2bc268617493",
+            "0ea7f3ac-cd77-4a3f-b42a-f6197b1e0e36",
+            "348ec164-9e70-480b-a632-f7c57ffcf70a",
+            "8337ccb0-a945-486b-ab42-5bba0f02aa40",
+            "3ca54938-ef2f-492c-be09-31958e1b4523",
+            "42562745-a17e-4086-a0f6-e4758e9b6a09",
+            "18ee4d3e-424a-486c-9a30-007c10c5058a",
+            "ab5a9e45-7f1b-4ec1-8851-a6d88a57a5b7",
+            "950e4094-bc2e-40c9-abe9-82bbf64a0adf",
+            "ea09c43a-4c99-4660-adf7-b1b1d63cac1d",
+            "7b0725e3-36df-44f2-815f-8f30c3e37be3",
+            "c2d5a30c-ef89-4704-b914-a10b25b7b4bd",
+            "f0cc659d-4d9f-4c71-84cd-4f62bfc16f08",
+            "111b83ff-5171-4c9e-8fcd-3473ceb40baa",
+            "bf84246c-db5f-4fb3-b182-56fad0eb559a",
+            "f5b8cda8-a9b8-4b0b-a414-ec25076ac64a",
+            "8ff7c20d-4fd7-43eb-8a0a-b5770e2774cf"
+        ],
+        "version": 1
+    },
+    "media_card_snapshots": {
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/VID_20261107_083419_023.mp4": {
+            "create_time": "2026-11-07T08:34:19",
+            "display_name": "VID_023.mp4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/VID_20261107_083419_023.mp4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817694848.481118_92181796002051.MP4": {
+            "create_time": "2026-11-30T01:27:31",
+            "display_name": "817694848.481118_92181796002051.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817694848.481118_92181796002051.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817695051.922584_182581796002254.MP4": {
+            "create_time": "2026-11-30T01:30:54",
+            "display_name": "817695051.922584_182581796002254.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817695051.922584_182581796002254.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817695132.84234_234161796002335.MP4": {
+            "create_time": "2026-11-30T01:32:15",
+            "display_name": "817695132.84234_234161796002335.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817695132.84234_234161796002335.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817695212.450042_263621796002414.MP4": {
+            "create_time": "2026-11-30T01:33:35",
+            "display_name": "817695212.450042_263621796002414.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817695212.450042_263621796002414.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817696244.426017_389481796003447.MP4": {
+            "create_time": "2026-11-30T01:50:47",
+            "display_name": "817696244.426017_389481796003447.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817696244.426017_389481796003447.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817696405.355598_414611796003607.MP4": {
+            "create_time": "2026-11-30T01:53:27",
+            "display_name": "817696405.355598_414611796003607.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817696405.355598_414611796003607.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817696789.034332_441051796003991.MP4": {
+            "create_time": "2026-11-30T01:59:51",
+            "display_name": "817696789.034332_441051796003991.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817696789.034332_441051796003991.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817696963.963602_521701796004166.MP4": {
+            "create_time": "2026-11-30T02:02:46",
+            "display_name": "817696963.963602_521701796004166.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817696963.963602_521701796004166.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817696981.770774_581341796004184.MP4": {
+            "create_time": "2026-11-30T02:03:04",
+            "display_name": "817696981.770774_581341796004184.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817696981.770774_581341796004184.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817697033.013495_661001796004235.MP4": {
+            "create_time": "2026-11-30T02:03:55",
+            "display_name": "817697033.013495_661001796004235.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817697033.013495_661001796004235.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817697303.631279_693331796004506.MP4": {
+            "create_time": "2026-11-30T02:08:26",
+            "display_name": "817697303.631279_693331796004506.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817697303.631279_693331796004506.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817697367.265272_720131796004570.MP4": {
+            "create_time": "2026-11-30T02:09:30",
+            "display_name": "817697367.265272_720131796004570.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817697367.265272_720131796004570.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817697596.715294_756871796004799.MP4": {
+            "create_time": "2026-11-30T02:13:19",
+            "display_name": "817697596.715294_756871796004799.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817697596.715294_756871796004799.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817697718.606978_785941796004921.MP4": {
+            "create_time": "2026-11-30T02:15:21",
+            "display_name": "817697718.606978_785941796004921.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817697718.606978_785941796004921.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817697807.413193_817061796005010.MP4": {
+            "create_time": "2026-11-30T02:16:50",
+            "display_name": "817697807.413193_817061796005010.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817697807.413193_817061796005010.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817697948.041384_875981796005150.MP4": {
+            "create_time": "2026-11-30T02:19:10",
+            "display_name": "817697948.041384_875981796005150.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817697948.041384_875981796005150.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817698059.763327_882061796005262.MP4": {
+            "create_time": "2026-11-30T02:21:03",
+            "display_name": "817698059.763327_882061796005262.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817698059.763327_882061796005262.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817698258.287544_920491796005461.MP4": {
+            "create_time": "2026-11-30T02:24:21",
+            "display_name": "817698258.287544_920491796005461.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817698258.287544_920491796005461.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817698704.028174_971871796005906.MP4": {
+            "create_time": "2026-11-30T02:31:46",
+            "display_name": "817698704.028174_971871796005906.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817698704.028174_971871796005906.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817698893.229265_983211796006095.MP4": {
+            "create_time": "2026-11-30T02:34:55",
+            "display_name": "817698893.229265_983211796006095.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817698893.229265_983211796006095.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817698925.859173_1004111796006129.MP4": {
+            "create_time": "2026-11-30T02:35:29",
+            "display_name": "817698925.859173_1004111796006129.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817698925.859173_1004111796006129.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817698991.565484_1016911796006194.MP4": {
+            "create_time": "2026-11-30T02:36:34",
+            "display_name": "817698991.565484_1016911796006194.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817698991.565484_1016911796006194.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817699091.366796_1096681796006293.MP4": {
+            "create_time": "2026-11-30T02:38:13",
+            "display_name": "817699091.366796_1096681796006293.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817699091.366796_1096681796006293.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817702291.125739_201141796009494.MP4": {
+            "create_time": "2026-11-30T03:31:35",
+            "display_name": "817702291.125739_201141796009494.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817702291.125739_201141796009494.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817702495.747656_335621796009698.MP4": {
+            "create_time": "2026-11-30T03:34:58",
+            "display_name": "817702495.747656_335621796009698.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817702495.747656_335621796009698.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817702665.459528_379141796009867.MP4": {
+            "create_time": "2026-11-30T03:37:48",
+            "display_name": "817702665.459528_379141796009867.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817702665.459528_379141796009867.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817702857.115341_471531796010059.MP4": {
+            "create_time": "2026-11-30T03:40:59",
+            "display_name": "817702857.115341_471531796010059.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817702857.115341_471531796010059.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817703019.571958_507331796010221.MP4": {
+            "create_time": "2026-11-30T03:43:41",
+            "display_name": "817703019.571958_507331796010221.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817703019.571958_507331796010221.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817703128.363134_588861796010331.MP4": {
+            "create_time": "2026-11-30T03:45:31",
+            "display_name": "817703128.363134_588861796010331.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817703128.363134_588861796010331.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817703244.852363_639461796010447.MP4": {
+            "create_time": "2026-11-30T03:47:27",
+            "display_name": "817703244.852363_639461796010447.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817703244.852363_639461796010447.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817703446.040833_676821796010648.MP4": {
+            "create_time": "2026-11-30T03:50:48",
+            "display_name": "817703446.040833_676821796010648.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817703446.040833_676821796010648.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817703745.588439_732381796010948.MP4": {
+            "create_time": "2026-11-30T03:55:48",
+            "display_name": "817703745.588439_732381796010948.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817703745.588439_732381796010948.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4038 copy.jpg": {
+            "create_time": "2026-11-07T06:40:36",
+            "display_name": "IMG_4038 copy.jpg",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4038 copy.jpg"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4039 copy.jpg": {
+            "create_time": "2026-11-07T06:40:38",
+            "display_name": "IMG_4039 copy.jpg",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4039 copy.jpg"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4040 copy.jpg": {
+            "create_time": "2026-11-07T06:40:39",
+            "display_name": "IMG_4040 copy.jpg",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4040 copy.jpg"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4042.MOV": {
+            "create_time": "2026-11-06T23:37:12",
+            "display_name": "IMG_4042.MOV",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4042.MOV"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4044.MOV": {
+            "create_time": "2026-11-07T00:04:53",
+            "display_name": "IMG_4044.MOV",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4044.MOV"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4045.MOV": {
+            "create_time": "2026-11-07T00:12:37",
+            "display_name": "IMG_4045.MOV",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4045.MOV"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4046.MOV": {
+            "create_time": "2026-11-07T00:12:48",
+            "display_name": "IMG_4046.MOV",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4046.MOV"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4047 copy.jpg": {
+            "create_time": "2026-11-07T08:25:45",
+            "display_name": "IMG_4047 copy.jpg",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4047 copy.jpg"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/ScreenRecording_12-01-2026 00-39-39_1.MP4": {
+            "create_time": "2026-12-01T00:39:39",
+            "display_name": "ScreenRecording_12-01-2026 00-39-39_1.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/ScreenRecording_12-01-2026 00-39-39_1.MP4"
+        }
+    },
+    "tab_media_uuids": [
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817695051.922584_182581796002254.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817702857.115341_471531796010059.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4046.MOV",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817697367.265272_720131796004570.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817695132.84234_234161796002335.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817696963.963602_521701796004166.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817697718.606978_785941796004921.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4047 copy.jpg",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817698991.565484_1016911796006194.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4038 copy.jpg",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/ScreenRecording_12-01-2026 00-39-39_1.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817697033.013495_661001796004235.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4045.MOV",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/VID_20261107_083419_023.mp4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817702495.747656_335621796009698.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817696405.355598_414611796003607.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817703446.040833_676821796010648.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817697303.631279_693331796004506.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817698704.028174_971871796005906.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4042.MOV",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817697807.413193_817061796005010.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817702291.125739_201141796009494.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817703019.571958_507331796010221.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817698059.763327_882061796005262.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817697596.715294_756871796004799.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817703745.588439_732381796010948.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4044.MOV",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4040 copy.jpg",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817696244.426017_389481796003447.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817695212.450042_263621796002414.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817703244.852363_639461796010447.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817697948.041384_875981796005150.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817698893.229265_983211796006095.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817696981.770774_581341796004184.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817703128.363134_588861796010331.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817699091.366796_1096681796006293.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817696789.034332_441051796003991.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817702665.459528_379141796009867.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/IMG_4039 copy.jpg",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817698925.859173_1004111796006129.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817698258.287544_920491796005461.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/117 - Siladen Resort Bunaken North Sulawesi - Negri/media/817694848.481118_92181796002051.MP4"
+    ],
+    "version": 1
+}
