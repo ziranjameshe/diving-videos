@@ -1,0 +1,428 @@
+{
+    "album_tree": {
+        "nodes": [
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/IMG_4048 copy.jpg",
+                "name": "IMG_4048 copy.jpg",
+                "node_uuid": "b3a7dc0e-0dc0-42e0-8758-2a461fb9ffcc",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/IMG_4053 copy.jpg",
+                "name": "IMG_4053 copy.jpg",
+                "node_uuid": "f24da4fb-5e44-42f1-8e41-371224571cec",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739984.48564_402751796047187.MP4",
+                "name": "817739984.48564_402751796047187.MP4",
+                "node_uuid": "be6ff909-ba4c-4228-a47c-e4d1d2bc26fc",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817723540.703072_330111796030742.MP4",
+                "name": "817723540.703072_330111796030742.MP4",
+                "node_uuid": "1eacba57-8d93-4a47-935b-33143e9d4535",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817723785.66076_383391796030988.MP4",
+                "name": "817723785.66076_383391796030988.MP4",
+                "node_uuid": "654d928d-bcc0-4812-b14b-a006869d36a2",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/IMG_4050 copy.jpg",
+                "name": "IMG_4050 copy.jpg",
+                "node_uuid": "c636bcd6-1594-4abe-a973-95c052d13126",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817744120.349054_525981796051323.MP4",
+                "name": "817744120.349054_525981796051323.MP4",
+                "node_uuid": "369d86d5-f7c6-4be2-a5d8-5a23614fbb56",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739904.918382_367771796047108.MP4",
+                "name": "817739904.918382_367771796047108.MP4",
+                "node_uuid": "3f8bc6bb-fa08-41ef-9160-0de06c389eb6",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817723342.332346_260341796030544.MP4",
+                "name": "817723342.332346_260341796030544.MP4",
+                "node_uuid": "0aeeeac0-2475-4a5a-a1fc-ac955a486227",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739611.380126_175021796046813.MP4",
+                "name": "817739611.380126_175021796046813.MP4",
+                "node_uuid": "8139a038-8199-4d5c-a56c-360499e621de",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817722718.943444_175821796029921.MP4",
+                "name": "817722718.943444_175821796029921.MP4",
+                "node_uuid": "a00affca-9b99-45f9-af77-26dd3e39e833",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/ScreenRecording_12-02-2026 01-00-37_1.MP4",
+                "name": "ScreenRecording_12-02-2026 01-00-37_1.MP4",
+                "node_uuid": "a5aad353-898c-4f62-9f31-9182a4d866e3",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817722906.011547_202101796030108.MP4",
+                "name": "817722906.011547_202101796030108.MP4",
+                "node_uuid": "2830e7c2-7f99-4ef8-beba-5ba8dbe07c00",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817723998.374382_463191796031201.MP4",
+                "name": "817723998.374382_463191796031201.MP4",
+                "node_uuid": "77fc1119-4552-442b-b444-448d8bd3045a",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739787.159721_334451796046989.MP4",
+                "name": "817739787.159721_334451796046989.MP4",
+                "node_uuid": "b3018b00-5278-4e54-913d-9631fe162841",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817723113.701249_221501796030316.MP4",
+                "name": "817723113.701249_221501796030316.MP4",
+                "node_uuid": "6725c072-106e-4cee-9133-e0fbec9681b4",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739699.245091_252411796046901.MP4",
+                "name": "817739699.245091_252411796046901.MP4",
+                "node_uuid": "b12456fd-d96f-45cd-9d8b-e3b57dd79072",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817744003.2026_434131796051205.MP4",
+                "name": "817744003.2026_434131796051205.MP4",
+                "node_uuid": "3df23438-e1b9-400a-bbf5-479be5a935b6",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739336.688845_48561796046539.MP4",
+                "name": "817739336.688845_48561796046539.MP4",
+                "node_uuid": "10b14f52-124f-4779-b6f7-8943e38e3e86",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739437.597987_48881796046639.MP4",
+                "name": "817739437.597987_48881796046639.MP4",
+                "node_uuid": "f0918cd0-922e-4802-82b1-4351066eae1e",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817722613.940859_48561796029816.MP4",
+                "name": "817722613.940859_48561796029816.MP4",
+                "node_uuid": "c00f0520-aaeb-48d3-8aeb-319849f35a8b",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739549.120383_147031796046751.MP4",
+                "name": "817739549.120383_147031796046751.MP4",
+                "node_uuid": "3b8e4274-01f8-4dd8-8bcd-e37cd82fb32d",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/IMG_4049 copy.jpg",
+                "name": "IMG_4049 copy.jpg",
+                "node_uuid": "9d7818b4-8424-4f2a-a7d8-b9876097ab27",
+                "parent_uuid": "",
+                "type": "Footage"
+            }
+        ],
+        "root_uuids": [
+            "c00f0520-aaeb-48d3-8aeb-319849f35a8b",
+            "a00affca-9b99-45f9-af77-26dd3e39e833",
+            "2830e7c2-7f99-4ef8-beba-5ba8dbe07c00",
+            "6725c072-106e-4cee-9133-e0fbec9681b4",
+            "0aeeeac0-2475-4a5a-a1fc-ac955a486227",
+            "1eacba57-8d93-4a47-935b-33143e9d4535",
+            "654d928d-bcc0-4812-b14b-a006869d36a2",
+            "77fc1119-4552-442b-b444-448d8bd3045a",
+            "10b14f52-124f-4779-b6f7-8943e38e3e86",
+            "f0918cd0-922e-4802-82b1-4351066eae1e",
+            "3b8e4274-01f8-4dd8-8bcd-e37cd82fb32d",
+            "8139a038-8199-4d5c-a56c-360499e621de",
+            "b12456fd-d96f-45cd-9d8b-e3b57dd79072",
+            "b3018b00-5278-4e54-913d-9631fe162841",
+            "3f8bc6bb-fa08-41ef-9160-0de06c389eb6",
+            "be6ff909-ba4c-4228-a47c-e4d1d2bc26fc",
+            "3df23438-e1b9-400a-bbf5-479be5a935b6",
+            "369d86d5-f7c6-4be2-a5d8-5a23614fbb56",
+            "b3a7dc0e-0dc0-42e0-8758-2a461fb9ffcc",
+            "9d7818b4-8424-4f2a-a7d8-b9876097ab27",
+            "c636bcd6-1594-4abe-a973-95c052d13126",
+            "f24da4fb-5e44-42f1-8e41-371224571cec",
+            "a5aad353-898c-4f62-9f31-9182a4d866e3"
+        ],
+        "version": 1
+    },
+    "media_card_snapshots": {
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817722613.940859_48561796029816.MP4": {
+            "create_time": "2026-11-30T09:10:16",
+            "display_name": "817722613.940859_48561796029816.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817722613.940859_48561796029816.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817722718.943444_175821796029921.MP4": {
+            "create_time": "2026-11-30T09:12:01",
+            "display_name": "817722718.943444_175821796029921.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817722718.943444_175821796029921.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817722906.011547_202101796030108.MP4": {
+            "create_time": "2026-11-30T09:15:08",
+            "display_name": "817722906.011547_202101796030108.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817722906.011547_202101796030108.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817723113.701249_221501796030316.MP4": {
+            "create_time": "2026-11-30T09:18:36",
+            "display_name": "817723113.701249_221501796030316.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817723113.701249_221501796030316.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817723342.332346_260341796030544.MP4": {
+            "create_time": "2026-11-30T09:22:24",
+            "display_name": "817723342.332346_260341796030544.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817723342.332346_260341796030544.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817723540.703072_330111796030742.MP4": {
+            "create_time": "2026-11-30T09:25:42",
+            "display_name": "817723540.703072_330111796030742.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817723540.703072_330111796030742.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817723785.66076_383391796030988.MP4": {
+            "create_time": "2026-11-30T09:29:48",
+            "display_name": "817723785.66076_383391796030988.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817723785.66076_383391796030988.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817723998.374382_463191796031201.MP4": {
+            "create_time": "2026-11-30T09:33:21",
+            "display_name": "817723998.374382_463191796031201.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817723998.374382_463191796031201.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739336.688845_48561796046539.MP4": {
+            "create_time": "2026-11-30T13:48:59",
+            "display_name": "817739336.688845_48561796046539.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739336.688845_48561796046539.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739437.597987_48881796046639.MP4": {
+            "create_time": "2026-11-30T13:50:40",
+            "display_name": "817739437.597987_48881796046639.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739437.597987_48881796046639.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739549.120383_147031796046751.MP4": {
+            "create_time": "2026-11-30T13:52:31",
+            "display_name": "817739549.120383_147031796046751.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739549.120383_147031796046751.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739611.380126_175021796046813.MP4": {
+            "create_time": "2026-11-30T13:53:33",
+            "display_name": "817739611.380126_175021796046813.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739611.380126_175021796046813.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739699.245091_252411796046901.MP4": {
+            "create_time": "2026-11-30T13:55:01",
+            "display_name": "817739699.245091_252411796046901.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739699.245091_252411796046901.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739787.159721_334451796046989.MP4": {
+            "create_time": "2026-11-30T13:56:29",
+            "display_name": "817739787.159721_334451796046989.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739787.159721_334451796046989.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739904.918382_367771796047108.MP4": {
+            "create_time": "2026-11-30T13:58:28",
+            "display_name": "817739904.918382_367771796047108.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739904.918382_367771796047108.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739984.48564_402751796047187.MP4": {
+            "create_time": "2026-11-30T13:59:47",
+            "display_name": "817739984.48564_402751796047187.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739984.48564_402751796047187.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817744003.2026_434131796051205.MP4": {
+            "create_time": "2026-11-30T15:06:45",
+            "display_name": "817744003.2026_434131796051205.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817744003.2026_434131796051205.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817744120.349054_525981796051323.MP4": {
+            "create_time": "2026-11-30T15:08:43",
+            "display_name": "817744120.349054_525981796051323.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817744120.349054_525981796051323.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/IMG_4048 copy.jpg": {
+            "create_time": "2026-11-07T10:40:36",
+            "display_name": "IMG_4048 copy.jpg",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/IMG_4048 copy.jpg"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/IMG_4049 copy.jpg": {
+            "create_time": "2026-11-07T10:40:41",
+            "display_name": "IMG_4049 copy.jpg",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/IMG_4049 copy.jpg"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/IMG_4050 copy.jpg": {
+            "create_time": "2026-11-07T12:21:39",
+            "display_name": "IMG_4050 copy.jpg",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/IMG_4050 copy.jpg"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/IMG_4053 copy.jpg": {
+            "create_time": "2026-11-07T12:57:40",
+            "display_name": "IMG_4053 copy.jpg",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/IMG_4053 copy.jpg"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/ScreenRecording_12-02-2026 01-00-37_1.MP4": {
+            "create_time": "2026-12-02T01:00:37",
+            "display_name": "ScreenRecording_12-02-2026 01-00-37_1.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/ScreenRecording_12-02-2026 01-00-37_1.MP4"
+        }
+    },
+    "tab_media_uuids": [
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739611.380126_175021796046813.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739336.688845_48561796046539.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/ScreenRecording_12-02-2026 01-00-37_1.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817744003.2026_434131796051205.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739549.120383_147031796046751.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739984.48564_402751796047187.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/IMG_4053 copy.jpg",
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817723785.66076_383391796030988.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817723540.703072_330111796030742.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817723342.332346_260341796030544.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817723113.701249_221501796030316.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817722613.940859_48561796029816.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817722718.943444_175821796029921.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739787.159721_334451796046989.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817723998.374382_463191796031201.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817744120.349054_525981796051323.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/IMG_4049 copy.jpg",
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/IMG_4050 copy.jpg",
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739437.597987_48881796046639.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817722906.011547_202101796030108.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739699.245091_252411796046901.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/IMG_4048 copy.jpg",
+        "/Volumes/LaCie/2026/November - Indonesia/118 - Siladen Resort Bunaken North Sulawesi - Mandolin Point/media/817739904.918382_367771796047108.MP4"
+    ],
+    "version": 1
+}

@@ -2,142 +2,9 @@
     "album_tree": {
         "nodes": [
             {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4007 copy.jpg",
-                "name": "IMG_4007 copy.jpg",
-                "node_uuid": "7841277a-c896-40ba-9c80-0ea415967308",
-                "parent_uuid": "",
-                "type": "Footage"
-            },
-            {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817596761.28622_298221795903963.MP4",
-                "name": "817596761.28622_298221795903963.MP4",
-                "node_uuid": "d3593a18-960f-439e-9783-c61d1a090efe",
-                "parent_uuid": "",
-                "type": "Footage"
-            },
-            {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_3987 copy.jpg",
-                "name": "IMG_3987 copy.jpg",
-                "node_uuid": "9d003c96-ee32-456f-9a72-f678bd21ca93",
-                "parent_uuid": "",
-                "type": "Footage"
-            },
-            {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817596643.460857_286381795903845.MP4",
-                "name": "817596643.460857_286381795903845.MP4",
-                "node_uuid": "3526b94c-a300-4b13-9f18-cfaa80f58f57",
-                "parent_uuid": "",
-                "type": "Footage"
-            },
-            {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4008 copy.jpg",
-                "name": "IMG_4008 copy.jpg",
-                "node_uuid": "5fba00fd-aee6-40e0-8d9b-007b69c11ccd",
-                "parent_uuid": "",
-                "type": "Footage"
-            },
-            {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817668147.590703_652091795975350.MP4",
-                "name": "817668147.590703_652091795975350.MP4",
-                "node_uuid": "95538bfa-5cad-4c14-afa8-eef9a6816c9d",
-                "parent_uuid": "",
-                "type": "Footage"
-            },
-            {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4013.MOV",
-                "name": "IMG_4013.MOV",
-                "node_uuid": "0573a5a6-6760-4dec-87e4-633f65f2d6f5",
-                "parent_uuid": "",
-                "type": "Footage"
-            },
-            {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817666645.593224_47801795973848.MP4",
-                "name": "817666645.593224_47801795973848.MP4",
-                "node_uuid": "b4ccab94-2e15-4c73-be88-596db216d81a",
-                "parent_uuid": "",
-                "type": "Footage"
-            },
-            {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817668407.227487_958191795975610.MP4",
-                "name": "817668407.227487_958191795975610.MP4",
-                "node_uuid": "779ebb22-31ac-45c2-9582-ca1f0d8f6caf",
-                "parent_uuid": "",
-                "type": "Footage"
-            },
-            {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817667801.308989_498551795975003.MP4",
-                "name": "817667801.308989_498551795975003.MP4",
-                "node_uuid": "109fd553-1eff-4db1-836b-e55e90cbbbc8",
-                "parent_uuid": "",
-                "type": "Footage"
-            },
-            {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817667107.954478_188201795974310.MP4",
-                "name": "817667107.954478_188201795974310.MP4",
-                "node_uuid": "8ebf5c3f-119f-4e51-af86-c0050f2c627c",
-                "parent_uuid": "",
-                "type": "Footage"
-            },
-            {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_3986.MOV",
-                "name": "IMG_3986.MOV",
-                "node_uuid": "2938698a-5073-436a-844f-fff349b62bd9",
-                "parent_uuid": "",
-                "type": "Footage"
-            },
-            {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4014 copy.jpg",
-                "name": "IMG_4014 copy.jpg",
-                "node_uuid": "621cb7d4-465d-4a0a-88cd-2b741a7436cd",
-                "parent_uuid": "",
-                "type": "Footage"
-            },
-            {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817596141.135176_95081795903362.MP4",
-                "name": "817596141.135176_95081795903362.MP4",
-                "node_uuid": "57fa0787-d566-4d58-a689-4adcc53ad215",
-                "parent_uuid": "",
-                "type": "Footage"
-            },
-            {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817668226.341195_749971795975428.MP4",
-                "name": "817668226.341195_749971795975428.MP4",
-                "node_uuid": "c16e292b-8874-4c17-96e2-fd2518d3ffbd",
-                "parent_uuid": "",
-                "type": "Footage"
-            },
-            {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817667317.227721_298261795974519.MP4",
-                "name": "817667317.227721_298261795974519.MP4",
-                "node_uuid": "154d1e67-dfcd-47b1-874e-f098e0f7dcac",
-                "parent_uuid": "",
-                "type": "Footage"
-            },
-            {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4001.MOV",
-                "name": "IMG_4001.MOV",
-                "node_uuid": "74e16ede-5721-4107-be33-050f6145b6a6",
-                "parent_uuid": "",
-                "type": "Footage"
-            },
-            {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817666892.697324_48121795974095.MP4",
-                "name": "817666892.697324_48121795974095.MP4",
-                "node_uuid": "e662e2d2-4bce-4cca-9bb8-8cee4e555cfa",
-                "parent_uuid": "",
-                "type": "Footage"
-            },
-            {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_3996.MOV",
-                "name": "IMG_3996.MOV",
-                "node_uuid": "b5dc0b62-1f4e-4733-a638-34a037cb93c3",
-                "parent_uuid": "",
-                "type": "Footage"
-            },
-            {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817667935.40696_596351795975137.MP4",
-                "name": "817667935.40696_596351795975137.MP4",
-                "node_uuid": "fb4670d6-5b59-4ea8-8663-300f58f99632",
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817596281.544481_168901795903484.MP4",
+                "name": "817596281.544481_168901795903484.MP4",
+                "node_uuid": "221ea171-c974-409a-8208-d5472ff0e7fd",
                 "parent_uuid": "",
                 "type": "Footage"
             },
@@ -149,16 +16,9 @@
                 "type": "Footage"
             },
             {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4005 copy.jpg",
-                "name": "IMG_4005 copy.jpg",
-                "node_uuid": "1e5acdaf-e00b-4f61-ab35-ef270238d730",
-                "parent_uuid": "",
-                "type": "Footage"
-            },
-            {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817596256.5346_151491795903458.MP4",
-                "name": "817596256.5346_151491795903458.MP4",
-                "node_uuid": "4781f1d3-d3af-41b6-bca2-3e3df835ec7a",
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4007 copy.jpg",
+                "name": "IMG_4007 copy.jpg",
+                "node_uuid": "7841277a-c896-40ba-9c80-0ea415967308",
                 "parent_uuid": "",
                 "type": "Footage"
             },
@@ -170,58 +30,30 @@
                 "type": "Footage"
             },
             {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/ScreenRecording_11-30-2026 01-41-39_1.MP4",
-                "name": "ScreenRecording_11-30-2026 01-41-39_1.MP4",
-                "node_uuid": "35e80ef6-2b46-4598-8fd0-0c5082208c74",
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817667317.227721_298261795974519.MP4",
+                "name": "817667317.227721_298261795974519.MP4",
+                "node_uuid": "154d1e67-dfcd-47b1-874e-f098e0f7dcac",
                 "parent_uuid": "",
                 "type": "Footage"
             },
             {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817596281.544481_168901795903484.MP4",
-                "name": "817596281.544481_168901795903484.MP4",
-                "node_uuid": "221ea171-c974-409a-8208-d5472ff0e7fd",
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_3986.MOV",
+                "name": "IMG_3986.MOV",
+                "node_uuid": "2938698a-5073-436a-844f-fff349b62bd9",
                 "parent_uuid": "",
                 "type": "Footage"
             },
             {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817597561.790051_440131795904764.MP4",
-                "name": "817597561.790051_440131795904764.MP4",
-                "node_uuid": "5e84b1b2-d0b7-4f59-85ad-2f8207689652",
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4008 copy.jpg",
+                "name": "IMG_4008 copy.jpg",
+                "node_uuid": "5fba00fd-aee6-40e0-8d9b-007b69c11ccd",
                 "parent_uuid": "",
                 "type": "Footage"
             },
             {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4010.MOV",
-                "name": "IMG_4010.MOV",
-                "node_uuid": "f9603fac-e313-4066-afa8-17ae8f5a2e5a",
-                "parent_uuid": "",
-                "type": "Footage"
-            },
-            {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817667407.855785_389831795974610.MP4",
-                "name": "817667407.855785_389831795974610.MP4",
-                "node_uuid": "37b52264-2f94-4f4d-b6ac-fed2aed63058",
-                "parent_uuid": "",
-                "type": "Footage"
-            },
-            {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4011.MOV",
-                "name": "IMG_4011.MOV",
-                "node_uuid": "22492b93-a5c7-4156-baa5-5e81fb32b35a",
-                "parent_uuid": "",
-                "type": "Footage"
-            },
-            {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_3998.MOV",
-                "name": "IMG_3998.MOV",
-                "node_uuid": "ac97b58b-3dd7-4c10-8a8a-72dceb84d620",
-                "parent_uuid": "",
-                "type": "Footage"
-            },
-            {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817667726.62374_440871795974929.MP4",
-                "name": "817667726.62374_440871795974929.MP4",
-                "node_uuid": "9a222ede-214b-4f74-8f73-d4b00749f319",
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817668320.290026_870701795975522.MP4",
+                "name": "817668320.290026_870701795975522.MP4",
+                "node_uuid": "f403d4a4-93dc-48be-9f83-0578f2f23a62",
                 "parent_uuid": "",
                 "type": "Footage"
             },
@@ -233,9 +65,58 @@
                 "type": "Footage"
             },
             {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817668320.290026_870701795975522.MP4",
-                "name": "817668320.290026_870701795975522.MP4",
-                "node_uuid": "f403d4a4-93dc-48be-9f83-0578f2f23a62",
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_3995.MOV",
+                "name": "IMG_3995.MOV",
+                "node_uuid": "b4d6684f-a437-4982-8753-294ed904057d",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/ScreenRecording_11-30-2026 01-41-39_1.MP4",
+                "name": "ScreenRecording_11-30-2026 01-41-39_1.MP4",
+                "node_uuid": "35e80ef6-2b46-4598-8fd0-0c5082208c74",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4011.MOV",
+                "name": "IMG_4011.MOV",
+                "node_uuid": "22492b93-a5c7-4156-baa5-5e81fb32b35a",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817668226.341195_749971795975428.MP4",
+                "name": "817668226.341195_749971795975428.MP4",
+                "node_uuid": "c16e292b-8874-4c17-96e2-fd2518d3ffbd",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4005 copy.jpg",
+                "name": "IMG_4005 copy.jpg",
+                "node_uuid": "1e5acdaf-e00b-4f61-ab35-ef270238d730",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817668147.590703_652091795975350.MP4",
+                "name": "817668147.590703_652091795975350.MP4",
+                "node_uuid": "95538bfa-5cad-4c14-afa8-eef9a6816c9d",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817666645.593224_47801795973848.MP4",
+                "name": "817666645.593224_47801795973848.MP4",
+                "node_uuid": "b4ccab94-2e15-4c73-be88-596db216d81a",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4013.MOV",
+                "name": "IMG_4013.MOV",
+                "node_uuid": "0573a5a6-6760-4dec-87e4-633f65f2d6f5",
                 "parent_uuid": "",
                 "type": "Footage"
             },
@@ -254,9 +135,9 @@
                 "type": "Footage"
             },
             {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_3990 copy.jpg",
-                "name": "IMG_3990 copy.jpg",
-                "node_uuid": "8d4ee497-b3cd-441f-98c8-d4a03d14d58c",
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817596256.5346_151491795903458.MP4",
+                "name": "817596256.5346_151491795903458.MP4",
+                "node_uuid": "4781f1d3-d3af-41b6-bca2-3e3df835ec7a",
                 "parent_uuid": "",
                 "type": "Footage"
             },
@@ -268,9 +149,128 @@
                 "type": "Footage"
             },
             {
-                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_3995.MOV",
-                "name": "IMG_3995.MOV",
-                "node_uuid": "b4d6684f-a437-4982-8753-294ed904057d",
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817667407.855785_389831795974610.MP4",
+                "name": "817667407.855785_389831795974610.MP4",
+                "node_uuid": "37b52264-2f94-4f4d-b6ac-fed2aed63058",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817667935.40696_596351795975137.MP4",
+                "name": "817667935.40696_596351795975137.MP4",
+                "node_uuid": "fb4670d6-5b59-4ea8-8663-300f58f99632",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4001.MOV",
+                "name": "IMG_4001.MOV",
+                "node_uuid": "74e16ede-5721-4107-be33-050f6145b6a6",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817596643.460857_286381795903845.MP4",
+                "name": "817596643.460857_286381795903845.MP4",
+                "node_uuid": "3526b94c-a300-4b13-9f18-cfaa80f58f57",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4010.MOV",
+                "name": "IMG_4010.MOV",
+                "node_uuid": "f9603fac-e313-4066-afa8-17ae8f5a2e5a",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817667726.62374_440871795974929.MP4",
+                "name": "817667726.62374_440871795974929.MP4",
+                "node_uuid": "9a222ede-214b-4f74-8f73-d4b00749f319",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817667107.954478_188201795974310.MP4",
+                "name": "817667107.954478_188201795974310.MP4",
+                "node_uuid": "8ebf5c3f-119f-4e51-af86-c0050f2c627c",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_3987 copy.jpg",
+                "name": "IMG_3987 copy.jpg",
+                "node_uuid": "9d003c96-ee32-456f-9a72-f678bd21ca93",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4014 copy.jpg",
+                "name": "IMG_4014 copy.jpg",
+                "node_uuid": "621cb7d4-465d-4a0a-88cd-2b741a7436cd",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817666892.697324_48121795974095.MP4",
+                "name": "817666892.697324_48121795974095.MP4",
+                "node_uuid": "e662e2d2-4bce-4cca-9bb8-8cee4e555cfa",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817596761.28622_298221795903963.MP4",
+                "name": "817596761.28622_298221795903963.MP4",
+                "node_uuid": "d3593a18-960f-439e-9783-c61d1a090efe",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_3990 copy.jpg",
+                "name": "IMG_3990 copy.jpg",
+                "node_uuid": "8d4ee497-b3cd-441f-98c8-d4a03d14d58c",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_3998.MOV",
+                "name": "IMG_3998.MOV",
+                "node_uuid": "ac97b58b-3dd7-4c10-8a8a-72dceb84d620",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817667801.308989_498551795975003.MP4",
+                "name": "817667801.308989_498551795975003.MP4",
+                "node_uuid": "109fd553-1eff-4db1-836b-e55e90cbbbc8",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_3996.MOV",
+                "name": "IMG_3996.MOV",
+                "node_uuid": "b5dc0b62-1f4e-4733-a638-34a037cb93c3",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817668407.227487_958191795975610.MP4",
+                "name": "817668407.227487_958191795975610.MP4",
+                "node_uuid": "779ebb22-31ac-45c2-9582-ca1f0d8f6caf",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817597561.790051_440131795904764.MP4",
+                "name": "817597561.790051_440131795904764.MP4",
+                "node_uuid": "5e84b1b2-d0b7-4f59-85ad-2f8207689652",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817596141.135176_95081795903362.MP4",
+                "name": "817596141.135176_95081795903362.MP4",
+                "node_uuid": "57fa0787-d566-4d58-a689-4adcc53ad215",
                 "parent_uuid": "",
                 "type": "Footage"
             }
@@ -672,45 +672,45 @@
         }
     },
     "tab_media_uuids": [
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817668407.227487_958191795975610.MP4",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4001.MOV",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817668320.290026_870701795975522.MP4",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817668226.341195_749971795975428.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817667726.62374_440871795974929.MP4",
         "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817667407.855785_389831795974610.MP4",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_3987 copy.jpg",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4008 copy.jpg",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_3990 copy.jpg",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_3996.MOV",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4007 copy.jpg",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4001.MOV",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_3986.MOV",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4005 copy.jpg",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817668226.341195_749971795975428.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817668407.227487_958191795975610.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817596643.460857_286381795903845.MP4",
         "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_3998.MOV",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817667935.40696_596351795975137.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4011.MOV",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817597561.790051_440131795904764.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817667317.227721_298261795974519.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817668320.290026_870701795975522.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4014 copy.jpg",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4008 copy.jpg",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817596357.353949_208231795903559.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_3995.MOV",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_3997.MOV",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4010.MOV",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817596281.544481_168901795903484.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_3990 copy.jpg",
         "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817596141.135176_95081795903362.MP4",
         "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817597423.443073_370751795904625.MP4",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817666892.697324_48121795974095.MP4",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4010.MOV",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817596357.353949_208231795903559.MP4",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4011.MOV",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4013.MOV",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4005 copy.jpg",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817668147.590703_652091795975350.MP4",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/ScreenRecording_11-30-2026 01-41-39_1.MP4",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817596452.254508_231781795903654.MP4",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4007 copy.jpg",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817597561.790051_440131795904764.MP4",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817667801.308989_498551795975003.MP4",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817596643.460857_286381795903845.MP4",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_3995.MOV",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817667317.227721_298261795974519.MP4",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_3999.MOV",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817667726.62374_440871795974929.MP4",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817666645.593224_47801795973848.MP4",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817596761.28622_298221795903963.MP4",
         "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817596839.24682_328501795904041.MP4",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817667935.40696_596351795975137.MP4",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4014 copy.jpg",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_3997.MOV",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817596256.5346_151491795903458.MP4",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817596281.544481_168901795903484.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_3987 copy.jpg",
         "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817667107.954478_188201795974310.MP4",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_3986.MOV",
-        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_3996.MOV"
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817596256.5346_151491795903458.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/ScreenRecording_11-30-2026 01-41-39_1.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817666892.697324_48121795974095.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817596452.254508_231781795903654.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_3999.MOV",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817666645.593224_47801795973848.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/IMG_4013.MOV",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817668147.590703_652091795975350.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817596761.28622_298221795903963.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/116 - Siladen Resort Bunaken North Sulawesi - Jalan Masuk - Night Dive/media/817667801.308989_498551795975003.MP4"
     ],
     "version": 1
 }
