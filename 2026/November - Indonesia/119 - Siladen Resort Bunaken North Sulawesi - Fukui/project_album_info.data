@@ -1,0 +1,608 @@
+{
+    "album_tree": {
+        "nodes": [
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/IMG_4066 copy.jpg",
+                "name": "IMG_4066 copy.jpg",
+                "node_uuid": "031d7f59-6bee-4d81-ae55-5f01cd05fd2f",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817771819.832659_576051796079022.MP4",
+                "name": "817771819.832659_576051796079022.MP4",
+                "node_uuid": "73f4de1f-6c80-46aa-9ec1-f6eb15525262",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817864734.208382_891171796171936.MP4",
+                "name": "817864734.208382_891171796171936.MP4",
+                "node_uuid": "794447ec-86a9-45ba-accb-96f174e0223f",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/IMG_4068.MOV",
+                "name": "IMG_4068.MOV",
+                "node_uuid": "4ed2d459-9d91-4af8-a920-f3ad9cce7ea0",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817864106.296119_648891796171309.MP4",
+                "name": "817864106.296119_648891796171309.MP4",
+                "node_uuid": "05b6cecd-5d46-4ea0-816e-6381ae8ca41b",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/VID_20261107_152320_078.mp4",
+                "name": "VID_078.mp4",
+                "node_uuid": "a4b8e2a5-dfb2-42f9-b7d7-57a0e37f6b3a",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817863878.328845_572691796171080.MP4",
+                "name": "817863878.328845_572691796171080.MP4",
+                "node_uuid": "f4c53b21-6eaa-49ae-a5b7-a4f080fc6084",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817769485.168763_95061796076687.MP4",
+                "name": "817769485.168763_95061796076687.MP4",
+                "node_uuid": "92157544-eefe-4884-83f8-ca2d126d8139",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817771420.402677_431451796078622.MP4",
+                "name": "817771420.402677_431451796078622.MP4",
+                "node_uuid": "bfe7648a-1b6c-4a81-bffb-8a76e4d0ce6c",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817863152.619823_341181796170354.MP4",
+                "name": "817863152.619823_341181796170354.MP4",
+                "node_uuid": "ff5df088-c7b0-46e2-a562-922323e3a26d",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817863673.005991_456881796170875.MP4",
+                "name": "817863673.005991_456881796170875.MP4",
+                "node_uuid": "35c5fd5e-77fc-4aca-b0fe-6254d09abfc0",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817770504.977798_189291796077707.MP4",
+                "name": "817770504.977798_189291796077707.MP4",
+                "node_uuid": "953f6340-5360-41ff-861c-50ef329f1a34",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817862842.993727_141601796170045.MP4",
+                "name": "817862842.993727_141601796170045.MP4",
+                "node_uuid": "83408379-77f1-478b-8238-185b18ab46d0",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817866350.999274_125591796173553.MP4",
+                "name": "817866350.999274_125591796173553.MP4",
+                "node_uuid": "b608a395-5b89-461d-9b47-f411558cf37f",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817770702.033088_272811796077904.MP4",
+                "name": "817770702.033088_272811796077904.MP4",
+                "node_uuid": "8307626d-3bc1-44f5-a416-3da904fa4a99",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817864598.424208_850231796171801.MP4",
+                "name": "817864598.424208_850231796171801.MP4",
+                "node_uuid": "e52dc1b3-4e76-4e33-97c6-09dde3da8ab9",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817862985.943744_227331796170188.MP4",
+                "name": "817862985.943744_227331796170188.MP4",
+                "node_uuid": "3d8fa4dc-85cb-4ca3-8242-fbadc3cbcdc2",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817866793.19996_253381796173996.MP4",
+                "name": "817866793.19996_253381796173996.MP4",
+                "node_uuid": "74f07630-a234-445a-9e0a-ba919d72e482",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817866490.432622_166101796173693.MP4",
+                "name": "817866490.432622_166101796173693.MP4",
+                "node_uuid": "37da47ef-e917-44b2-855a-4c8c1e496528",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817864395.847415_712931796171598.MP4",
+                "name": "817864395.847415_712931796171598.MP4",
+                "node_uuid": "e7f1bbc6-64bb-4cc8-9b84-c40598804881",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817771559.702344_508291796078762.MP4",
+                "name": "817771559.702344_508291796078762.MP4",
+                "node_uuid": "22cd40d5-0175-4590-858a-6ed42fb6f31b",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817771633.713423_537631796078836.MP4",
+                "name": "817771633.713423_537631796078836.MP4",
+                "node_uuid": "d3027f74-949e-4a5a-82ea-bf5ac93136db",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817866401.17332_126181796173604.MP4",
+                "name": "817866401.17332_126181796173604.MP4",
+                "node_uuid": "6c35f3d6-db7a-4a34-9b95-585738e4dd21",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/ScreenRecording_12-03-2026 00-37-41_1.MP4",
+                "name": "ScreenRecording_12-03-2026 00-37-41_1.MP4",
+                "node_uuid": "9bc47ba4-2526-40fd-bf72-efba4f860919",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817866554.758537_198701796173757.MP4",
+                "name": "817866554.758537_198701796173757.MP4",
+                "node_uuid": "1949f522-385b-40d2-b3f7-7877a12827d6",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817864483.807678_789041796171686.MP4",
+                "name": "817864483.807678_789041796171686.MP4",
+                "node_uuid": "e83e691e-22e6-4086-ab18-cb1e435faf8d",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/IMG_20261107_153918_088.jpg",
+                "name": "IMG_088.jpg",
+                "node_uuid": "2102a43a-7579-4e31-839b-9f7f07fdd353",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817863802.868479_491961796171005.MP4",
+                "name": "817863802.868479_491961796171005.MP4",
+                "node_uuid": "f8fe51c7-2218-42c8-9359-b202ec088ef1",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817866291.996141_93711796173494.MP4",
+                "name": "817866291.996141_93711796173494.MP4",
+                "node_uuid": "08252f9b-24d0-42e5-87fa-cf0c096cd5d3",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817863045.881882_262451796170248.MP4",
+                "name": "817863045.881882_262451796170248.MP4",
+                "node_uuid": "1bf5f33e-6ca5-46b6-8545-ff126ab72cf1",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817863565.383699_422721796170767.MP4",
+                "name": "817863565.383699_422721796170767.MP4",
+                "node_uuid": "cf94ef4a-936b-4f41-b196-a41fdd126d41",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817771322.884631_391491796078525.MP4",
+                "name": "817771322.884631_391491796078525.MP4",
+                "node_uuid": "0604e7a7-9a03-4298-b8d6-381cb86ab816",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817771198.040043_310311796078400.MP4",
+                "name": "817771198.040043_310311796078400.MP4",
+                "node_uuid": "6353cb0a-33ff-4d97-b565-397ca5cef482",
+                "parent_uuid": "",
+                "type": "Footage"
+            }
+        ],
+        "root_uuids": [
+            "2102a43a-7579-4e31-839b-9f7f07fdd353",
+            "a4b8e2a5-dfb2-42f9-b7d7-57a0e37f6b3a",
+            "92157544-eefe-4884-83f8-ca2d126d8139",
+            "953f6340-5360-41ff-861c-50ef329f1a34",
+            "8307626d-3bc1-44f5-a416-3da904fa4a99",
+            "6353cb0a-33ff-4d97-b565-397ca5cef482",
+            "0604e7a7-9a03-4298-b8d6-381cb86ab816",
+            "bfe7648a-1b6c-4a81-bffb-8a76e4d0ce6c",
+            "22cd40d5-0175-4590-858a-6ed42fb6f31b",
+            "d3027f74-949e-4a5a-82ea-bf5ac93136db",
+            "73f4de1f-6c80-46aa-9ec1-f6eb15525262",
+            "83408379-77f1-478b-8238-185b18ab46d0",
+            "3d8fa4dc-85cb-4ca3-8242-fbadc3cbcdc2",
+            "1bf5f33e-6ca5-46b6-8545-ff126ab72cf1",
+            "ff5df088-c7b0-46e2-a562-922323e3a26d",
+            "cf94ef4a-936b-4f41-b196-a41fdd126d41",
+            "35c5fd5e-77fc-4aca-b0fe-6254d09abfc0",
+            "f8fe51c7-2218-42c8-9359-b202ec088ef1",
+            "f4c53b21-6eaa-49ae-a5b7-a4f080fc6084",
+            "05b6cecd-5d46-4ea0-816e-6381ae8ca41b",
+            "e7f1bbc6-64bb-4cc8-9b84-c40598804881",
+            "e83e691e-22e6-4086-ab18-cb1e435faf8d",
+            "e52dc1b3-4e76-4e33-97c6-09dde3da8ab9",
+            "794447ec-86a9-45ba-accb-96f174e0223f",
+            "08252f9b-24d0-42e5-87fa-cf0c096cd5d3",
+            "b608a395-5b89-461d-9b47-f411558cf37f",
+            "6c35f3d6-db7a-4a34-9b95-585738e4dd21",
+            "37da47ef-e917-44b2-855a-4c8c1e496528",
+            "1949f522-385b-40d2-b3f7-7877a12827d6",
+            "74f07630-a234-445a-9e0a-ba919d72e482",
+            "4ed2d459-9d91-4af8-a920-f3ad9cce7ea0",
+            "031d7f59-6bee-4d81-ae55-5f01cd05fd2f",
+            "9bc47ba4-2526-40fd-bf72-efba4f860919"
+        ],
+        "version": 1
+    },
+    "media_card_snapshots": {
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/IMG_20261107_153918_088.jpg": {
+            "create_time": "2026-11-07T15:39:18",
+            "display_name": "IMG_088.jpg",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/IMG_20261107_153918_088.jpg"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/VID_20261107_152320_078.mp4": {
+            "create_time": "2026-11-07T15:23:20",
+            "display_name": "VID_078.mp4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/VID_20261107_152320_078.mp4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817769485.168763_95061796076687.MP4": {
+            "create_time": "2026-11-30T22:11:27",
+            "display_name": "817769485.168763_95061796076687.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817769485.168763_95061796076687.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817770504.977798_189291796077707.MP4": {
+            "create_time": "2026-11-30T22:28:27",
+            "display_name": "817770504.977798_189291796077707.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817770504.977798_189291796077707.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817770702.033088_272811796077904.MP4": {
+            "create_time": "2026-11-30T22:31:44",
+            "display_name": "817770702.033088_272811796077904.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817770702.033088_272811796077904.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817771198.040043_310311796078400.MP4": {
+            "create_time": "2026-11-30T22:40:00",
+            "display_name": "817771198.040043_310311796078400.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817771198.040043_310311796078400.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817771322.884631_391491796078525.MP4": {
+            "create_time": "2026-11-30T22:42:05",
+            "display_name": "817771322.884631_391491796078525.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817771322.884631_391491796078525.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817771420.402677_431451796078622.MP4": {
+            "create_time": "2026-11-30T22:43:42",
+            "display_name": "817771420.402677_431451796078622.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817771420.402677_431451796078622.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817771559.702344_508291796078762.MP4": {
+            "create_time": "2026-11-30T22:46:02",
+            "display_name": "817771559.702344_508291796078762.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817771559.702344_508291796078762.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817771633.713423_537631796078836.MP4": {
+            "create_time": "2026-11-30T22:47:16",
+            "display_name": "817771633.713423_537631796078836.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817771633.713423_537631796078836.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817771819.832659_576051796079022.MP4": {
+            "create_time": "2026-11-30T22:50:22",
+            "display_name": "817771819.832659_576051796079022.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817771819.832659_576051796079022.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817862842.993727_141601796170045.MP4": {
+            "create_time": "2026-12-02T00:07:25",
+            "display_name": "817862842.993727_141601796170045.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817862842.993727_141601796170045.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817862985.943744_227331796170188.MP4": {
+            "create_time": "2026-12-02T00:09:48",
+            "display_name": "817862985.943744_227331796170188.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817862985.943744_227331796170188.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817863045.881882_262451796170248.MP4": {
+            "create_time": "2026-12-02T00:10:48",
+            "display_name": "817863045.881882_262451796170248.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817863045.881882_262451796170248.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817863152.619823_341181796170354.MP4": {
+            "create_time": "2026-12-02T00:12:34",
+            "display_name": "817863152.619823_341181796170354.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817863152.619823_341181796170354.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817863565.383699_422721796170767.MP4": {
+            "create_time": "2026-12-02T00:19:27",
+            "display_name": "817863565.383699_422721796170767.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817863565.383699_422721796170767.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817863673.005991_456881796170875.MP4": {
+            "create_time": "2026-12-02T00:21:15",
+            "display_name": "817863673.005991_456881796170875.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817863673.005991_456881796170875.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817863802.868479_491961796171005.MP4": {
+            "create_time": "2026-12-02T00:23:25",
+            "display_name": "817863802.868479_491961796171005.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817863802.868479_491961796171005.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817863878.328845_572691796171080.MP4": {
+            "create_time": "2026-12-02T00:24:40",
+            "display_name": "817863878.328845_572691796171080.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817863878.328845_572691796171080.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817864106.296119_648891796171309.MP4": {
+            "create_time": "2026-12-02T00:28:29",
+            "display_name": "817864106.296119_648891796171309.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817864106.296119_648891796171309.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817864395.847415_712931796171598.MP4": {
+            "create_time": "2026-12-02T00:33:18",
+            "display_name": "817864395.847415_712931796171598.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817864395.847415_712931796171598.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817864483.807678_789041796171686.MP4": {
+            "create_time": "2026-12-02T00:34:46",
+            "display_name": "817864483.807678_789041796171686.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817864483.807678_789041796171686.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817864598.424208_850231796171801.MP4": {
+            "create_time": "2026-12-02T00:36:41",
+            "display_name": "817864598.424208_850231796171801.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817864598.424208_850231796171801.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817864734.208382_891171796171936.MP4": {
+            "create_time": "2026-12-02T00:38:56",
+            "display_name": "817864734.208382_891171796171936.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817864734.208382_891171796171936.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817866291.996141_93711796173494.MP4": {
+            "create_time": "2026-12-02T01:04:54",
+            "display_name": "817866291.996141_93711796173494.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817866291.996141_93711796173494.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817866350.999274_125591796173553.MP4": {
+            "create_time": "2026-12-02T01:05:53",
+            "display_name": "817866350.999274_125591796173553.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817866350.999274_125591796173553.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817866401.17332_126181796173604.MP4": {
+            "create_time": "2026-12-02T01:06:44",
+            "display_name": "817866401.17332_126181796173604.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817866401.17332_126181796173604.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817866490.432622_166101796173693.MP4": {
+            "create_time": "2026-12-02T01:08:13",
+            "display_name": "817866490.432622_166101796173693.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817866490.432622_166101796173693.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817866554.758537_198701796173757.MP4": {
+            "create_time": "2026-12-02T01:09:17",
+            "display_name": "817866554.758537_198701796173757.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817866554.758537_198701796173757.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817866793.19996_253381796173996.MP4": {
+            "create_time": "2026-12-02T01:13:16",
+            "display_name": "817866793.19996_253381796173996.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817866793.19996_253381796173996.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/IMG_4066 copy.jpg": {
+            "create_time": "2026-11-07T15:17:36",
+            "display_name": "IMG_4066 copy.jpg",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/IMG_4066 copy.jpg"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/IMG_4068.MOV": {
+            "create_time": "2026-11-07T08:43:58",
+            "display_name": "IMG_4068.MOV",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/IMG_4068.MOV"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/ScreenRecording_12-03-2026 00-37-41_1.MP4": {
+            "create_time": "2026-12-03T00:37:41",
+            "display_name": "ScreenRecording_12-03-2026 00-37-41_1.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/ScreenRecording_12-03-2026 00-37-41_1.MP4"
+        }
+    },
+    "tab_media_uuids": [
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/VID_20261107_152320_078.mp4",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817769485.168763_95061796076687.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817863565.383699_422721796170767.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817771322.884631_391491796078525.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817866554.758537_198701796173757.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817866350.999274_125591796173553.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817770504.977798_189291796077707.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817863802.868479_491961796171005.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/IMG_20261107_153918_088.jpg",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817862842.993727_141601796170045.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817863045.881882_262451796170248.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817864106.296119_648891796171309.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817771420.402677_431451796078622.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817863152.619823_341181796170354.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817771198.040043_310311796078400.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/IMG_4068.MOV",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817863673.005991_456881796170875.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817863878.328845_572691796171080.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817771819.832659_576051796079022.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/IMG_4066 copy.jpg",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817771633.713423_537631796078836.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817866793.19996_253381796173996.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/ScreenRecording_12-03-2026 00-37-41_1.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817866490.432622_166101796173693.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817864395.847415_712931796171598.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817864734.208382_891171796171936.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817771559.702344_508291796078762.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817770702.033088_272811796077904.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817864483.807678_789041796171686.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817864598.424208_850231796171801.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817862985.943744_227331796170188.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817866291.996141_93711796173494.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/119 - Siladen Resort Bunaken North Sulawesi - Fukui/media/817866401.17332_126181796173604.MP4"
+    ],
+    "version": 1
+}
