@@ -1,0 +1,518 @@
+{
+    "album_tree": {
+        "nodes": [
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/ScreenRecording_12-09-2026 18-51-40_1.MP4",
+                "name": "ScreenRecording_12-09-2026 18-51-40_1.MP4",
+                "node_uuid": "ad977fd3-487b-4159-b230-82f289d9caee",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817926307.240895_220001796233509.MP4",
+                "name": "817926307.240895_220001796233509.MP4",
+                "node_uuid": "5ca57825-3532-45e1-bf9a-0fa16fd2793a",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942658.438174_149191796249862.MP4",
+                "name": "817942658.438174_149191796249862.MP4",
+                "node_uuid": "1655642e-5482-4261-be01-9be145b3d279",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942958.360104_262591796250160.MP4",
+                "name": "817942958.360104_262591796250160.MP4",
+                "node_uuid": "dfff3330-bab8-4726-bf77-75fa07cecf4f",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/IMG_4195 copy.jpg",
+                "name": "IMG_4195 copy.jpg",
+                "node_uuid": "86114125-5752-4c8b-b36e-5833b895f6dc",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817927360.579448_555661796234562.MP4",
+                "name": "817927360.579448_555661796234562.MP4",
+                "node_uuid": "110603e4-a577-404b-85c7-dfb749f61f2e",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817929738.759131_661171796236941.MP4",
+                "name": "817929738.759131_661171796236941.MP4",
+                "node_uuid": "4ba5dc15-c25e-4765-9875-328ff7f1683f",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817925964.818856_89221796233167.MP4",
+                "name": "817925964.818856_89221796233167.MP4",
+                "node_uuid": "56ede07e-2ad2-45dc-8f00-ce5c9946898c",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817926622.245265_423191796233825.MP4",
+                "name": "817926622.245265_423191796233825.MP4",
+                "node_uuid": "f7295473-29e2-40da-b63b-481efa429fe1",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942009.726637_988281796249212.MP4",
+                "name": "817942009.726637_988281796249212.MP4",
+                "node_uuid": "e2621dee-aefa-4817-a1af-70574b181a12",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817926972.777891_486721796234175.MP4",
+                "name": "817926972.777891_486721796234175.MP4",
+                "node_uuid": "b015c416-2680-4b2a-b6e1-c0c7aa7827d8",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817941950.150657_912461796249152.MP4",
+                "name": "817941950.150657_912461796249152.MP4",
+                "node_uuid": "9b060544-6969-4829-95f6-3fc6eae74460",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817926035.360743_89541796233237.MP4",
+                "name": "817926035.360743_89541796233237.MP4",
+                "node_uuid": "241a28b0-c5b7-41ef-91a1-0717648b1340",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/Screenshot 2026-12-09 at 18.19.52.png",
+                "name": "Screenshot 2026-12-09 at 18.19.52.png",
+                "node_uuid": "e6578f54-e343-4793-aba9-a465ff104bb3",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817926552.124507_343671796233754.MP4",
+                "name": "817926552.124507_343671796233754.MP4",
+                "node_uuid": "c1aeda31-b066-4a27-9366-224fd2fef7ed",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817941806.811425_832561796249009.MP4",
+                "name": "817941806.811425_832561796249009.MP4",
+                "node_uuid": "fc13c68a-9b54-46c3-a0e1-f31e48d43792",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817927279.452965_548121796234482.MP4",
+                "name": "817927279.452965_548121796234482.MP4",
+                "node_uuid": "f16ab446-691b-486f-9274-ffb38640778a",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817941786.741905_805201796248989.MP4",
+                "name": "817941786.741905_805201796248989.MP4",
+                "node_uuid": "5a129bf5-3146-41de-adc4-26a2e72a4ae8",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942168.386289_1061971796249370.MP4",
+                "name": "817942168.386289_1061971796249370.MP4",
+                "node_uuid": "0c680f23-058e-4875-bb46-648cd77e588d",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942815.927772_154851796250018.MP4",
+                "name": "817942815.927772_154851796250018.MP4",
+                "node_uuid": "bff5b5ab-96cd-475b-86c0-5ff857ff1722",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/IMG_5438.jpg",
+                "name": "IMG_5438.jpg",
+                "node_uuid": "940a4992-cccb-4d80-9581-74940ea084a8",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942058.313729_1032191796249260.MP4",
+                "name": "817942058.313729_1032191796249260.MP4",
+                "node_uuid": "506c6e2f-e5e9-46ff-a615-c64e8fb8818e",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/IMG_5407.PNG",
+                "name": "IMG_5407.PNG",
+                "node_uuid": "16524354-c0c8-4f6e-8804-4848d9b96521",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942899.105828_186731796250101.MP4",
+                "name": "817942899.105828_186731796250101.MP4",
+                "node_uuid": "cc5a59bb-4569-487c-a4bb-2b8c38da1025",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/VID_20261108_104237_178.mp4",
+                "name": "VID_178.mp4",
+                "node_uuid": "67dd7c58-c8d0-460a-9100-8bd8e3d9776f",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942255.771638_1104131796249458.MP4",
+                "name": "817942255.771638_1104131796249458.MP4",
+                "node_uuid": "40c9e976-fbb3-47e3-8429-0b5022249777",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817926179.095153_177381796233381.MP4",
+                "name": "817926179.095153_177381796233381.MP4",
+                "node_uuid": "5eee81db-8952-46ed-ba8b-7f834d64993a",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817926377.181755_249101796233579.MP4",
+                "name": "817926377.181755_249101796233579.MP4",
+                "node_uuid": "2b5c3bc4-69e8-42ee-9d1f-8d5dfdf70eee",
+                "parent_uuid": "",
+                "type": "Footage"
+            }
+        ],
+        "root_uuids": [
+            "56ede07e-2ad2-45dc-8f00-ce5c9946898c",
+            "241a28b0-c5b7-41ef-91a1-0717648b1340",
+            "5eee81db-8952-46ed-ba8b-7f834d64993a",
+            "5ca57825-3532-45e1-bf9a-0fa16fd2793a",
+            "2b5c3bc4-69e8-42ee-9d1f-8d5dfdf70eee",
+            "c1aeda31-b066-4a27-9366-224fd2fef7ed",
+            "f7295473-29e2-40da-b63b-481efa429fe1",
+            "b015c416-2680-4b2a-b6e1-c0c7aa7827d8",
+            "f16ab446-691b-486f-9274-ffb38640778a",
+            "110603e4-a577-404b-85c7-dfb749f61f2e",
+            "4ba5dc15-c25e-4765-9875-328ff7f1683f",
+            "5a129bf5-3146-41de-adc4-26a2e72a4ae8",
+            "fc13c68a-9b54-46c3-a0e1-f31e48d43792",
+            "9b060544-6969-4829-95f6-3fc6eae74460",
+            "e2621dee-aefa-4817-a1af-70574b181a12",
+            "506c6e2f-e5e9-46ff-a615-c64e8fb8818e",
+            "0c680f23-058e-4875-bb46-648cd77e588d",
+            "40c9e976-fbb3-47e3-8429-0b5022249777",
+            "1655642e-5482-4261-be01-9be145b3d279",
+            "bff5b5ab-96cd-475b-86c0-5ff857ff1722",
+            "cc5a59bb-4569-487c-a4bb-2b8c38da1025",
+            "dfff3330-bab8-4726-bf77-75fa07cecf4f",
+            "67dd7c58-c8d0-460a-9100-8bd8e3d9776f",
+            "86114125-5752-4c8b-b36e-5833b895f6dc",
+            "16524354-c0c8-4f6e-8804-4848d9b96521",
+            "940a4992-cccb-4d80-9581-74940ea084a8",
+            "e6578f54-e343-4793-aba9-a465ff104bb3",
+            "ad977fd3-487b-4159-b230-82f289d9caee"
+        ],
+        "version": 1
+    },
+    "media_card_snapshots": {
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/VID_20261108_104237_178.mp4": {
+            "create_time": "2026-11-08T10:42:37",
+            "display_name": "VID_178.mp4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/VID_20261108_104237_178.mp4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817925964.818856_89221796233167.MP4": {
+            "create_time": "2026-12-02T17:39:27",
+            "display_name": "817925964.818856_89221796233167.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817925964.818856_89221796233167.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817926035.360743_89541796233237.MP4": {
+            "create_time": "2026-12-02T17:40:37",
+            "display_name": "817926035.360743_89541796233237.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817926035.360743_89541796233237.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817926179.095153_177381796233381.MP4": {
+            "create_time": "2026-12-02T17:43:01",
+            "display_name": "817926179.095153_177381796233381.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817926179.095153_177381796233381.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817926307.240895_220001796233509.MP4": {
+            "create_time": "2026-12-02T17:45:09",
+            "display_name": "817926307.240895_220001796233509.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817926307.240895_220001796233509.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817926377.181755_249101796233579.MP4": {
+            "create_time": "2026-12-02T17:46:19",
+            "display_name": "817926377.181755_249101796233579.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817926377.181755_249101796233579.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817926552.124507_343671796233754.MP4": {
+            "create_time": "2026-12-02T17:49:14",
+            "display_name": "817926552.124507_343671796233754.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817926552.124507_343671796233754.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817926622.245265_423191796233825.MP4": {
+            "create_time": "2026-12-02T17:50:25",
+            "display_name": "817926622.245265_423191796233825.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817926622.245265_423191796233825.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817926972.777891_486721796234175.MP4": {
+            "create_time": "2026-12-02T17:56:15",
+            "display_name": "817926972.777891_486721796234175.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817926972.777891_486721796234175.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817927279.452965_548121796234482.MP4": {
+            "create_time": "2026-12-02T18:01:22",
+            "display_name": "817927279.452965_548121796234482.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817927279.452965_548121796234482.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817927360.579448_555661796234562.MP4": {
+            "create_time": "2026-12-02T18:02:43",
+            "display_name": "817927360.579448_555661796234562.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817927360.579448_555661796234562.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817929738.759131_661171796236941.MP4": {
+            "create_time": "2026-12-02T18:42:21",
+            "display_name": "817929738.759131_661171796236941.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817929738.759131_661171796236941.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817941786.741905_805201796248989.MP4": {
+            "create_time": "2026-12-02T22:03:09",
+            "display_name": "817941786.741905_805201796248989.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817941786.741905_805201796248989.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817941806.811425_832561796249009.MP4": {
+            "create_time": "2026-12-02T22:03:29",
+            "display_name": "817941806.811425_832561796249009.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817941806.811425_832561796249009.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817941950.150657_912461796249152.MP4": {
+            "create_time": "2026-12-02T22:05:52",
+            "display_name": "817941950.150657_912461796249152.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817941950.150657_912461796249152.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942009.726637_988281796249212.MP4": {
+            "create_time": "2026-12-02T22:06:52",
+            "display_name": "817942009.726637_988281796249212.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942009.726637_988281796249212.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942058.313729_1032191796249260.MP4": {
+            "create_time": "2026-12-02T22:07:40",
+            "display_name": "817942058.313729_1032191796249260.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942058.313729_1032191796249260.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942168.386289_1061971796249370.MP4": {
+            "create_time": "2026-12-02T22:09:30",
+            "display_name": "817942168.386289_1061971796249370.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942168.386289_1061971796249370.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942255.771638_1104131796249458.MP4": {
+            "create_time": "2026-12-02T22:10:58",
+            "display_name": "817942255.771638_1104131796249458.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942255.771638_1104131796249458.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942658.438174_149191796249862.MP4": {
+            "create_time": "2026-12-02T22:17:42",
+            "display_name": "817942658.438174_149191796249862.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942658.438174_149191796249862.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942815.927772_154851796250018.MP4": {
+            "create_time": "2026-12-02T22:20:18",
+            "display_name": "817942815.927772_154851796250018.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942815.927772_154851796250018.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942899.105828_186731796250101.MP4": {
+            "create_time": "2026-12-02T22:21:41",
+            "display_name": "817942899.105828_186731796250101.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942899.105828_186731796250101.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942958.360104_262591796250160.MP4": {
+            "create_time": "2026-12-02T22:22:40",
+            "display_name": "817942958.360104_262591796250160.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942958.360104_262591796250160.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/IMG_4195 copy.jpg": {
+            "create_time": "2026-11-08T10:34:16",
+            "display_name": "IMG_4195 copy.jpg",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/IMG_4195 copy.jpg"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/IMG_5407.PNG": {
+            "create_time": "2026-12-08T02:19:15",
+            "display_name": "IMG_5407.PNG",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/IMG_5407.PNG"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/IMG_5438.jpg": {
+            "create_time": "2026-12-09T17:42:07",
+            "display_name": "IMG_5438.jpg",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/IMG_5438.jpg"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/ScreenRecording_12-09-2026 18-51-40_1.MP4": {
+            "create_time": "2026-12-09T18:51:40",
+            "display_name": "ScreenRecording_12-09-2026 18-51-40_1.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/ScreenRecording_12-09-2026 18-51-40_1.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/Screenshot 2026-12-09 at 18.19.52.png": {
+            "create_time": "2026-12-09T18:19:58",
+            "display_name": "Screenshot 2026-12-09 at 18.19.52.png",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/Screenshot 2026-12-09 at 18.19.52.png"
+        }
+    },
+    "tab_media_uuids": [
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942009.726637_988281796249212.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/Screenshot 2026-12-09 at 18.19.52.png",
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/IMG_5407.PNG",
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817941806.811425_832561796249009.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/IMG_5438.jpg",
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942958.360104_262591796250160.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/IMG_4195 copy.jpg",
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942058.313729_1032191796249260.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817926307.240895_220001796233509.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817926179.095153_177381796233381.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817926377.181755_249101796233579.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817941786.741905_805201796248989.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817926622.245265_423191796233825.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942255.771638_1104131796249458.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942658.438174_149191796249862.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942168.386289_1061971796249370.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942815.927772_154851796250018.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817929738.759131_661171796236941.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817926972.777891_486721796234175.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817926035.360743_89541796233237.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817927360.579448_555661796234562.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817941950.150657_912461796249152.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817942899.105828_186731796250101.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817927279.452965_548121796234482.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817926552.124507_343671796233754.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/ScreenRecording_12-09-2026 18-51-40_1.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/media/817925964.818856_89221796233167.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/122 - Siladen Resort Bunaken North Sulawesi - Sachiko’s Point/VID_20261108_104237_178.mp4"
+    ],
+    "version": 1
+}
