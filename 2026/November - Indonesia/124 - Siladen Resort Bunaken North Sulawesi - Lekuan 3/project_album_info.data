@@ -1,0 +1,878 @@
+{
+    "album_tree": {
+        "nodes": [
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818467913.006626_40401796775115.MP4",
+                "name": "818467913.006626_40401796775115.MP4",
+                "node_uuid": "36b63fb3-aac0-4afa-84bf-2a4438381909",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818473737.086114_891231796780939.MP4",
+                "name": "818473737.086114_891231796780939.MP4",
+                "node_uuid": "f78f2564-34e9-464a-a42a-010de6b2b435",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818469383.466645_348911796776585.MP4",
+                "name": "818469383.466645_348911796776585.MP4",
+                "node_uuid": "33286ec1-eab2-4c13-9d68-83787f67d4d9",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818472112.405642_620391796779314.MP4",
+                "name": "818472112.405642_620391796779314.MP4",
+                "node_uuid": "ffaeb054-bf40-4ee1-b85a-cace6cefa4fd",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818468420.610807_212951796775623.MP4",
+                "name": "818468420.610807_212951796775623.MP4",
+                "node_uuid": "67143f31-aba9-4a54-a664-e99bc799e14d",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/IMG_4303.MOV",
+                "name": "IMG_4303.MOV",
+                "node_uuid": "e6e294f4-7b33-4f64-b3ca-82812e33df30",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818378217.324815_614241796685419.MP4",
+                "name": "818378217.324815_614241796685419.MP4",
+                "node_uuid": "378ccccb-f98b-4596-b69c-89723f108bbd",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818468766.61205_282991796775968.MP4",
+                "name": "818468766.61205_282991796775968.MP4",
+                "node_uuid": "68a8e79c-5841-413a-a124-a9531407dfde",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818467772.316644_40131796774974.MP4",
+                "name": "818467772.316644_40131796774974.MP4",
+                "node_uuid": "f557f220-9c8d-4b32-b7ad-c321d083bcea",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818375636.7263_322081796682839.MP4",
+                "name": "818375636.7263_322081796682839.MP4",
+                "node_uuid": "c9ff45f9-debb-45b6-b3ea-d9b6b143ed21",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818468244.869573_143601796775447.MP4",
+                "name": "818468244.869573_143601796775447.MP4",
+                "node_uuid": "0caf2335-50b9-49a1-8f6d-9e9c998143d9",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/VID_20261109_082647_241.mp4",
+                "name": "VID_241.mp4",
+                "node_uuid": "5e1d022c-167e-450e-81a7-a5b05972ef51",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818471161.140709_559741796778933.MP4",
+                "name": "818471161.140709_559741796778933.MP4",
+                "node_uuid": "c4d1a3c0-dbd7-464a-b0b5-4443c2a32458",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818375349.208197_212131796682552.MP4",
+                "name": "818375349.208197_212131796682552.MP4",
+                "node_uuid": "bd393da1-ad16-431c-89e7-343128e1686c",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818468090.482098_135721796775292.MP4",
+                "name": "818468090.482098_135721796775292.MP4",
+                "node_uuid": "d55c9959-8ac2-44aa-a157-30c32eed6f11",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818471913.548569_599671796779115.MP4",
+                "name": "818471913.548569_599671796779115.MP4",
+                "node_uuid": "5776d8d5-d9f9-471c-b3cc-f4ef6a738784",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818375119.371284_165061796682321.MP4",
+                "name": "818375119.371284_165061796682321.MP4",
+                "node_uuid": "9f1083a4-b9d5-4bfc-9405-4620f8152b6b",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818375256.411356_193161796682458.MP4",
+                "name": "818375256.411356_193161796682458.MP4",
+                "node_uuid": "9d71ec22-3502-49a7-a227-e0b486c1ff53",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/VID_20261109_092800_277.mp4",
+                "name": "VID_277.mp4",
+                "node_uuid": "4b06ded6-67f7-4437-8320-d59a148aff76",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818374590.319467_79121796681792.MP4",
+                "name": "818374590.319467_79121796681792.MP4",
+                "node_uuid": "b55222f6-c06e-45ee-bd23-e88b3f123c84",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818374485.370006_40131796681688.MP4",
+                "name": "818374485.370006_40131796681688.MP4",
+                "node_uuid": "7ee2ec4d-7002-4381-b8c9-0fae3d8111c1",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818472386.080308_757881796779588.MP4",
+                "name": "818472386.080308_757881796779588.MP4",
+                "node_uuid": "cd5c578b-d438-4b16-87f8-95ccc3d65a50",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/ScreenRecording_12-15-2026 01-18-39_1.mov",
+                "name": "ScreenRecording_12-15-2026 01-18-39_1.mov",
+                "node_uuid": "46871afd-4898-4121-a4c0-83275954f66f",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/VID_20261109_082426_239.mp4",
+                "name": "VID_239.mp4",
+                "node_uuid": "a609533a-9e58-48ed-bac6-6b028b2f648d",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818375494.330971_235821796682697.MP4",
+                "name": "818375494.330971_235821796682697.MP4",
+                "node_uuid": "d9d416f2-1a07-4b6f-a5e0-a96c45fba24b",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/Pasted Graphic 5.png",
+                "name": "Pasted Graphic 5.png",
+                "node_uuid": "b78033f9-02ca-4499-b411-1de892471ae7",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818472221.489545_671231796779423.MP4",
+                "name": "818472221.489545_671231796779423.MP4",
+                "node_uuid": "a7439eb8-d2f5-4407-a52d-650c7c0bf839",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818377268.265037_470461796684470.MP4",
+                "name": "818377268.265037_470461796684470.MP4",
+                "node_uuid": "203d05b1-54e2-4dd2-8c69-9573f3482924",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818469033.556159_317131796776235.MP4",
+                "name": "818469033.556159_317131796776235.MP4",
+                "node_uuid": "df1bf309-5e50-4139-8ad2-ac091418685f",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818298341.056803_41431796605544.MP4",
+                "name": "818298341.056803_41431796605544.MP4",
+                "node_uuid": "ce614512-a772-4959-b28d-e867d5f55fdb",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818468013.663668_79721796775215.MP4",
+                "name": "818468013.663668_79721796775215.MP4",
+                "node_uuid": "72486011-bf1a-4d09-83f0-00d968e2f779",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818378166.035271_540201796685368.MP4",
+                "name": "818378166.035271_540201796685368.MP4",
+                "node_uuid": "0065a1b9-0260-495e-aabd-cc110e7caff6",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818377900.995012_519271796685103.MP4",
+                "name": "818377900.995012_519271796685103.MP4",
+                "node_uuid": "ef077465-0997-46fe-bca3-8c328d65b390",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/IMG_4302.MOV",
+                "name": "IMG_4302.MOV",
+                "node_uuid": "05101dca-28cd-4dc5-af2b-749ea12a360b",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818473685.041111_846291796780887.MP4",
+                "name": "818473685.041111_846291796780887.MP4",
+                "node_uuid": "f2bea709-fe7c-498a-bab8-e170cb217eba",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818377852.640426_505031796685055.MP4",
+                "name": "818377852.640426_505031796685055.MP4",
+                "node_uuid": "dc0050c3-b440-4943-a53d-02996bba5ba3",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/VID_20261109_082525_240.mp4",
+                "name": "VID_240.mp4",
+                "node_uuid": "164625bd-42be-4f7b-bc2e-ea4c87fc39f4",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818380545.546498_668291796687747.MP4",
+                "name": "818380545.546498_668291796687747.MP4",
+                "node_uuid": "5da5e51d-ac86-424d-b48f-8a20b1c71499",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/IMG_4305 copy.jpg",
+                "name": "IMG_4305 copy.jpg",
+                "node_uuid": "acd6857c-e117-41b6-a88c-d14538afa988",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818375551.110423_297921796682753.MP4",
+                "name": "818375551.110423_297921796682753.MP4",
+                "node_uuid": "9f2f6036-cc65-4fef-995a-e6aa3673f8f7",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/VID_20261109_082345_238.mp4",
+                "name": "VID_238.mp4",
+                "node_uuid": "da4cbae2-5c60-45a2-aa3a-ca0743e17245",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818375935.769868_389581796683138.MP4",
+                "name": "818375935.769868_389581796683138.MP4",
+                "node_uuid": "70f343f5-65ac-477b-bb44-422efed246a5",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818469666.557857_487811796776868.MP4",
+                "name": "818469666.557857_487811796776868.MP4",
+                "node_uuid": "5321c896-5335-4bd9-bc0b-981e0f8b53dc",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818472265.855733_719041796779468.MP4",
+                "name": "818472265.855733_719041796779468.MP4",
+                "node_uuid": "c4cc6b63-a3c8-437d-9f9b-7e2b6376deca",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818376402.168591_408261796683605.MP4",
+                "name": "818376402.168591_408261796683605.MP4",
+                "node_uuid": "5264c646-f694-4f73-ab8d-6307dc37d7e0",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/IMG_4301.MOV",
+                "name": "IMG_4301.MOV",
+                "node_uuid": "8e651b95-c683-4085-8d1e-6431edc0d76e",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/IMG_5525.jpg",
+                "name": "IMG_5525.jpg",
+                "node_uuid": "e8d3d21f-74d0-4e57-a475-cbac257fe6bc",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818469527.692358_416221796776729.MP4",
+                "name": "818469527.692358_416221796776729.MP4",
+                "node_uuid": "56122c16-80df-4b38-88a7-33bbd72a31fa",
+                "parent_uuid": "",
+                "type": "Footage"
+            }
+        ],
+        "root_uuids": [
+            "da4cbae2-5c60-45a2-aa3a-ca0743e17245",
+            "a609533a-9e58-48ed-bac6-6b028b2f648d",
+            "164625bd-42be-4f7b-bc2e-ea4c87fc39f4",
+            "5e1d022c-167e-450e-81a7-a5b05972ef51",
+            "ce614512-a772-4959-b28d-e867d5f55fdb",
+            "7ee2ec4d-7002-4381-b8c9-0fae3d8111c1",
+            "b55222f6-c06e-45ee-bd23-e88b3f123c84",
+            "9f1083a4-b9d5-4bfc-9405-4620f8152b6b",
+            "9d71ec22-3502-49a7-a227-e0b486c1ff53",
+            "bd393da1-ad16-431c-89e7-343128e1686c",
+            "d9d416f2-1a07-4b6f-a5e0-a96c45fba24b",
+            "9f2f6036-cc65-4fef-995a-e6aa3673f8f7",
+            "c9ff45f9-debb-45b6-b3ea-d9b6b143ed21",
+            "70f343f5-65ac-477b-bb44-422efed246a5",
+            "5264c646-f694-4f73-ab8d-6307dc37d7e0",
+            "203d05b1-54e2-4dd2-8c69-9573f3482924",
+            "dc0050c3-b440-4943-a53d-02996bba5ba3",
+            "ef077465-0997-46fe-bca3-8c328d65b390",
+            "0065a1b9-0260-495e-aabd-cc110e7caff6",
+            "378ccccb-f98b-4596-b69c-89723f108bbd",
+            "5da5e51d-ac86-424d-b48f-8a20b1c71499",
+            "f557f220-9c8d-4b32-b7ad-c321d083bcea",
+            "36b63fb3-aac0-4afa-84bf-2a4438381909",
+            "72486011-bf1a-4d09-83f0-00d968e2f779",
+            "d55c9959-8ac2-44aa-a157-30c32eed6f11",
+            "0caf2335-50b9-49a1-8f6d-9e9c998143d9",
+            "67143f31-aba9-4a54-a664-e99bc799e14d",
+            "68a8e79c-5841-413a-a124-a9531407dfde",
+            "df1bf309-5e50-4139-8ad2-ac091418685f",
+            "33286ec1-eab2-4c13-9d68-83787f67d4d9",
+            "56122c16-80df-4b38-88a7-33bbd72a31fa",
+            "5321c896-5335-4bd9-bc0b-981e0f8b53dc",
+            "c4d1a3c0-dbd7-464a-b0b5-4443c2a32458",
+            "5776d8d5-d9f9-471c-b3cc-f4ef6a738784",
+            "ffaeb054-bf40-4ee1-b85a-cace6cefa4fd",
+            "a7439eb8-d2f5-4407-a52d-650c7c0bf839",
+            "c4cc6b63-a3c8-437d-9f9b-7e2b6376deca",
+            "cd5c578b-d438-4b16-87f8-95ccc3d65a50",
+            "f2bea709-fe7c-498a-bab8-e170cb217eba",
+            "f78f2564-34e9-464a-a42a-010de6b2b435",
+            "8e651b95-c683-4085-8d1e-6431edc0d76e",
+            "05101dca-28cd-4dc5-af2b-749ea12a360b",
+            "e6e294f4-7b33-4f64-b3ca-82812e33df30",
+            "acd6857c-e117-41b6-a88c-d14538afa988",
+            "b78033f9-02ca-4499-b411-1de892471ae7",
+            "e8d3d21f-74d0-4e57-a475-cbac257fe6bc",
+            "4b06ded6-67f7-4437-8320-d59a148aff76",
+            "46871afd-4898-4121-a4c0-83275954f66f"
+        ],
+        "version": 1
+    },
+    "media_card_snapshots": {
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/VID_20261109_082345_238.mp4": {
+            "create_time": "2026-11-09T08:23:45",
+            "display_name": "VID_238.mp4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/VID_20261109_082345_238.mp4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/VID_20261109_082426_239.mp4": {
+            "create_time": "2026-11-09T08:24:26",
+            "display_name": "VID_239.mp4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/VID_20261109_082426_239.mp4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/VID_20261109_082525_240.mp4": {
+            "create_time": "2026-11-09T08:25:25",
+            "display_name": "VID_240.mp4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/VID_20261109_082525_240.mp4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/VID_20261109_082647_241.mp4": {
+            "create_time": "2026-11-09T08:26:47",
+            "display_name": "VID_241.mp4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/VID_20261109_082647_241.mp4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/VID_20261109_092800_277.mp4": {
+            "create_time": "2026-11-09T09:28:00",
+            "display_name": "VID_277.mp4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/VID_20261109_092800_277.mp4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818298341.056803_41431796605544.MP4": {
+            "create_time": "2026-12-07T01:05:44",
+            "display_name": "818298341.056803_41431796605544.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818298341.056803_41431796605544.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818374485.370006_40131796681688.MP4": {
+            "create_time": "2026-12-07T22:14:48",
+            "display_name": "818374485.370006_40131796681688.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818374485.370006_40131796681688.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818374590.319467_79121796681792.MP4": {
+            "create_time": "2026-12-07T22:16:32",
+            "display_name": "818374590.319467_79121796681792.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818374590.319467_79121796681792.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818375119.371284_165061796682321.MP4": {
+            "create_time": "2026-12-07T22:25:21",
+            "display_name": "818375119.371284_165061796682321.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818375119.371284_165061796682321.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818375256.411356_193161796682458.MP4": {
+            "create_time": "2026-12-07T22:27:39",
+            "display_name": "818375256.411356_193161796682458.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818375256.411356_193161796682458.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818375349.208197_212131796682552.MP4": {
+            "create_time": "2026-12-07T22:29:12",
+            "display_name": "818375349.208197_212131796682552.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818375349.208197_212131796682552.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818375494.330971_235821796682697.MP4": {
+            "create_time": "2026-12-07T22:31:37",
+            "display_name": "818375494.330971_235821796682697.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818375494.330971_235821796682697.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818375551.110423_297921796682753.MP4": {
+            "create_time": "2026-12-07T22:32:34",
+            "display_name": "818375551.110423_297921796682753.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818375551.110423_297921796682753.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818375636.7263_322081796682839.MP4": {
+            "create_time": "2026-12-07T22:33:59",
+            "display_name": "818375636.7263_322081796682839.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818375636.7263_322081796682839.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818375935.769868_389581796683138.MP4": {
+            "create_time": "2026-12-07T22:38:58",
+            "display_name": "818375935.769868_389581796683138.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818375935.769868_389581796683138.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818376402.168591_408261796683605.MP4": {
+            "create_time": "2026-12-07T22:46:45",
+            "display_name": "818376402.168591_408261796683605.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818376402.168591_408261796683605.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818377268.265037_470461796684470.MP4": {
+            "create_time": "2026-12-07T23:01:10",
+            "display_name": "818377268.265037_470461796684470.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818377268.265037_470461796684470.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818377852.640426_505031796685055.MP4": {
+            "create_time": "2026-12-07T23:10:55",
+            "display_name": "818377852.640426_505031796685055.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818377852.640426_505031796685055.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818377900.995012_519271796685103.MP4": {
+            "create_time": "2026-12-07T23:11:43",
+            "display_name": "818377900.995012_519271796685103.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818377900.995012_519271796685103.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818378166.035271_540201796685368.MP4": {
+            "create_time": "2026-12-07T23:16:08",
+            "display_name": "818378166.035271_540201796685368.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818378166.035271_540201796685368.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818378217.324815_614241796685419.MP4": {
+            "create_time": "2026-12-07T23:16:59",
+            "display_name": "818378217.324815_614241796685419.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818378217.324815_614241796685419.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818380545.546498_668291796687747.MP4": {
+            "create_time": "2026-12-07T23:55:48",
+            "display_name": "818380545.546498_668291796687747.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818380545.546498_668291796687747.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818467772.316644_40131796774974.MP4": {
+            "create_time": "2026-12-09T00:09:34",
+            "display_name": "818467772.316644_40131796774974.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818467772.316644_40131796774974.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818467913.006626_40401796775115.MP4": {
+            "create_time": "2026-12-09T00:11:55",
+            "display_name": "818467913.006626_40401796775115.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818467913.006626_40401796775115.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818468013.663668_79721796775215.MP4": {
+            "create_time": "2026-12-09T00:13:36",
+            "display_name": "818468013.663668_79721796775215.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818468013.663668_79721796775215.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818468090.482098_135721796775292.MP4": {
+            "create_time": "2026-12-09T00:14:52",
+            "display_name": "818468090.482098_135721796775292.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818468090.482098_135721796775292.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818468244.869573_143601796775447.MP4": {
+            "create_time": "2026-12-09T00:17:27",
+            "display_name": "818468244.869573_143601796775447.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818468244.869573_143601796775447.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818468420.610807_212951796775623.MP4": {
+            "create_time": "2026-12-09T00:20:23",
+            "display_name": "818468420.610807_212951796775623.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818468420.610807_212951796775623.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818468766.61205_282991796775968.MP4": {
+            "create_time": "2026-12-09T00:26:08",
+            "display_name": "818468766.61205_282991796775968.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818468766.61205_282991796775968.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818469033.556159_317131796776235.MP4": {
+            "create_time": "2026-12-09T00:30:35",
+            "display_name": "818469033.556159_317131796776235.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818469033.556159_317131796776235.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818469383.466645_348911796776585.MP4": {
+            "create_time": "2026-12-09T00:36:25",
+            "display_name": "818469383.466645_348911796776585.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818469383.466645_348911796776585.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818469527.692358_416221796776729.MP4": {
+            "create_time": "2026-12-09T00:38:49",
+            "display_name": "818469527.692358_416221796776729.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818469527.692358_416221796776729.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818469666.557857_487811796776868.MP4": {
+            "create_time": "2026-12-09T00:41:08",
+            "display_name": "818469666.557857_487811796776868.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818469666.557857_487811796776868.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818471161.140709_559741796778933.MP4": {
+            "create_time": "2026-12-09T01:15:33",
+            "display_name": "818471161.140709_559741796778933.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818471161.140709_559741796778933.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818471913.548569_599671796779115.MP4": {
+            "create_time": "2026-12-09T01:18:35",
+            "display_name": "818471913.548569_599671796779115.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818471913.548569_599671796779115.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818472112.405642_620391796779314.MP4": {
+            "create_time": "2026-12-09T01:21:54",
+            "display_name": "818472112.405642_620391796779314.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818472112.405642_620391796779314.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818472221.489545_671231796779423.MP4": {
+            "create_time": "2026-12-09T01:23:43",
+            "display_name": "818472221.489545_671231796779423.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818472221.489545_671231796779423.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818472265.855733_719041796779468.MP4": {
+            "create_time": "2026-12-09T01:24:28",
+            "display_name": "818472265.855733_719041796779468.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818472265.855733_719041796779468.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818472386.080308_757881796779588.MP4": {
+            "create_time": "2026-12-09T01:26:28",
+            "display_name": "818472386.080308_757881796779588.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818472386.080308_757881796779588.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818473685.041111_846291796780887.MP4": {
+            "create_time": "2026-12-09T01:48:07",
+            "display_name": "818473685.041111_846291796780887.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818473685.041111_846291796780887.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818473737.086114_891231796780939.MP4": {
+            "create_time": "2026-12-09T01:49:00",
+            "display_name": "818473737.086114_891231796780939.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818473737.086114_891231796780939.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/IMG_4301.MOV": {
+            "create_time": "2026-11-08T22:50:11",
+            "display_name": "IMG_4301.MOV",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/IMG_4301.MOV"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/IMG_4302.MOV": {
+            "create_time": "2026-11-08T22:55:52",
+            "display_name": "IMG_4302.MOV",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/IMG_4302.MOV"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/IMG_4303.MOV": {
+            "create_time": "2026-11-08T23:57:45",
+            "display_name": "IMG_4303.MOV",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/IMG_4303.MOV"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/IMG_4305 copy.jpg": {
+            "create_time": "2026-11-09T08:14:15",
+            "display_name": "IMG_4305 copy.jpg",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/IMG_4305 copy.jpg"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/IMG_5525.jpg": {
+            "create_time": "2026-12-14T03:03:05",
+            "display_name": "IMG_5525.jpg",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/IMG_5525.jpg"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/Pasted Graphic 5.png": {
+            "create_time": "2026-12-07T01:17:36",
+            "display_name": "Pasted Graphic 5.png",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/Pasted Graphic 5.png"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/ScreenRecording_12-15-2026 01-18-39_1.mov": {
+            "create_time": "2026-12-15T01:19:58",
+            "display_name": "ScreenRecording_12-15-2026 01-18-39_1.mov",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/ScreenRecording_12-15-2026 01-18-39_1.mov"
+        }
+    },
+    "tab_media_uuids": [
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818374590.319467_79121796681792.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818378217.324815_614241796685419.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818298341.056803_41431796605544.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818471913.548569_599671796779115.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818376402.168591_408261796683605.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/VID_20261109_082647_241.mp4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818375494.330971_235821796682697.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818375119.371284_165061796682321.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818468420.610807_212951796775623.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/IMG_4303.MOV",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818472221.489545_671231796779423.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818468244.869573_143601796775447.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818473737.086114_891231796780939.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/IMG_4301.MOV",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818375551.110423_297921796682753.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818469666.557857_487811796776868.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/IMG_4302.MOV",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818375935.769868_389581796683138.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818377852.640426_505031796685055.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818467772.316644_40131796774974.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818380545.546498_668291796687747.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818468090.482098_135721796775292.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818375636.7263_322081796682839.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818377900.995012_519271796685103.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818469527.692358_416221796776729.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818375349.208197_212131796682552.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818468013.663668_79721796775215.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818374485.370006_40131796681688.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818469033.556159_317131796776235.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818469383.466645_348911796776585.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/Pasted Graphic 5.png",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/VID_20261109_082345_238.mp4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818472386.080308_757881796779588.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/IMG_4305 copy.jpg",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818471161.140709_559741796778933.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/VID_20261109_082525_240.mp4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818472112.405642_620391796779314.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818473685.041111_846291796780887.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818467913.006626_40401796775115.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/VID_20261109_082426_239.mp4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818472265.855733_719041796779468.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/VID_20261109_092800_277.mp4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/IMG_5525.jpg",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/ScreenRecording_12-15-2026 01-18-39_1.mov",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818378166.035271_540201796685368.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818375256.411356_193161796682458.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818468766.61205_282991796775968.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/124 - Siladen Resort Bunaken North Sulawesi - Lekuan 3/media/818377268.265037_470461796684470.MP4"
+    ],
+    "version": 1
+}
