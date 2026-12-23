@@ -1,0 +1,788 @@
+{
+    "album_tree": {
+        "nodes": [
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818521983.909607_144621796829186.MP4",
+                "name": "818521983.909607_144621796829186.MP4",
+                "node_uuid": "8dffb01d-c062-41cc-8161-b6db36fc8f4d",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/IMG_5842.PNG",
+                "name": "IMG_5842.PNG",
+                "node_uuid": "c5d87e66-aefa-4e5f-a5b3-0b08e5d53df6",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818551987.306073_675931796859189.MP4",
+                "name": "818551987.306073_675931796859189.MP4",
+                "node_uuid": "87b09b7a-d09e-4b82-8828-07c462880d20",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818532855.56408_256541796840058.MP4",
+                "name": "818532855.56408_256541796840058.MP4",
+                "node_uuid": "407b8628-e06c-4d25-b32f-eeee3f023b86",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/Pasted Graphic 5.png",
+                "name": "Pasted Graphic 5.png",
+                "node_uuid": "61777910-e2d8-46b2-8c5a-38a2d5d9d3ad",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818532752.948593_256221796839955.MP4",
+                "name": "818532752.948593_256221796839955.MP4",
+                "node_uuid": "d38d0269-1da1-4b29-8478-25942229b933",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/VID_20261109_103951_278.mp4",
+                "name": "VID_278.mp4",
+                "node_uuid": "cec1bc79-d230-4b28-8883-847c22ce29e9",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818551431.375451_460261796858633.MP4",
+                "name": "818551431.375451_460261796858633.MP4",
+                "node_uuid": "200bf33b-9f6c-492d-8098-88850def6273",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818550582.180202_175461796857784.MP4",
+                "name": "818550582.180202_175461796857784.MP4",
+                "node_uuid": "1cb52a13-3fcf-4072-891b-bd6fac634640",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818532970.313343_291691796840172.MP4",
+                "name": "818532970.313343_291691796840172.MP4",
+                "node_uuid": "dca2e5fd-4500-4dfe-bde0-f9e950f1bb83",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818551190.406084_389411796858392.MP4",
+                "name": "818551190.406084_389411796858392.MP4",
+                "node_uuid": "1e98cec7-85c0-40da-b8e5-e8fc56910e94",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818523011.647008_145841796830213.MP4",
+                "name": "818523011.647008_145841796830213.MP4",
+                "node_uuid": "53adfdb5-005d-4f7f-b5ff-0d56cb6aaeb5",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818550918.392849_295731796858121.MP4",
+                "name": "818550918.392849_295731796858121.MP4",
+                "node_uuid": "db159f0e-8f35-4dbf-9296-c712ce289194",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818532358.742677_220231796839561.MP4",
+                "name": "818532358.742677_220231796839561.MP4",
+                "node_uuid": "f239edf9-8abc-4d6b-a7c0-5edcb57f265f",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818534386.444341_397581796841588.MP4",
+                "name": "818534386.444341_397581796841588.MP4",
+                "node_uuid": "e1a5374b-fcf7-47a7-aab6-f9984a03e013",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818551907.42755_634601796859109.MP4",
+                "name": "818551907.42755_634601796859109.MP4",
+                "node_uuid": "bb01860c-c2a8-4624-8d26-f64e9ec680c6",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818510289.511234_79401796817492.MP4",
+                "name": "818510289.511234_79401796817492.MP4",
+                "node_uuid": "1e8aa765-3390-4873-b7ae-78d07bef18ed",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818531089.050962_147671796838291.MP4",
+                "name": "818531089.050962_147671796838291.MP4",
+                "node_uuid": "b1dc7c38-2f9f-4538-adfe-bfa6ae399a74",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818534313.451683_397261796841515.MP4",
+                "name": "818534313.451683_397261796841515.MP4",
+                "node_uuid": "a8c18459-8260-4da3-827c-d57358e51611",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818531316.631787_148111796838519.MP4",
+                "name": "818531316.631787_148111796838519.MP4",
+                "node_uuid": "efcc82f8-8001-4dec-9807-da41348557af",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818531841.127526_184221796839043.MP4",
+                "name": "818531841.127526_184221796839043.MP4",
+                "node_uuid": "44453d8f-27eb-4239-bc0c-9d93f771b348",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818475620.957223_982021796782823.MP4",
+                "name": "818475620.957223_982021796782823.MP4",
+                "node_uuid": "f199e9ab-81b0-4fc0-8e45-282ce7112f32",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818550534.300547_97001796857736.MP4",
+                "name": "818550534.300547_97001796857736.MP4",
+                "node_uuid": "6d257433-7129-49da-948e-7b2b55c736e4",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818531962.14555_219661796839164.MP4",
+                "name": "818531962.14555_219661796839164.MP4",
+                "node_uuid": "0a26ed8a-6b05-43ae-8952-693d6de507ed",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818551066.620031_315051796858269.MP4",
+                "name": "818551066.620031_315051796858269.MP4",
+                "node_uuid": "976ec0d7-bff2-4bc8-87d3-889c7370c240",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818552055.347149_763481796859257.MP4",
+                "name": "818552055.347149_763481796859257.MP4",
+                "node_uuid": "5e90d9d8-a429-4c5c-839c-e3cb45cf1cee",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818522441.222323_145381796829643.MP4",
+                "name": "818522441.222323_145381796829643.MP4",
+                "node_uuid": "50fc0460-5f63-4fa4-9b8d-06308202f336",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818533905.216025_361911796841107.MP4",
+                "name": "818533905.216025_361911796841107.MP4",
+                "node_uuid": "4729acba-74c3-494b-9e1c-8bbe1ba32d31",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818521734.761966_37821796828937.MP4",
+                "name": "818521734.761966_37821796828937.MP4",
+                "node_uuid": "9a81f71a-4cc4-4354-8ee1-3fba80d23ed2",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818534101.148676_362231796841304.MP4",
+                "name": "818534101.148676_362231796841304.MP4",
+                "node_uuid": "c3ebfdfc-abbf-48a9-b9b1-ed783683c5c7",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/IMG_4328.MOV",
+                "name": "IMG_4328.MOV",
+                "node_uuid": "5d04185f-b293-4c32-927b-d89b25b3931e",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818550049.536336_38171796857254.MP4",
+                "name": "818550049.536336_38171796857254.MP4",
+                "node_uuid": "42541e30-1ac0-4bf2-bbf0-2bb5abda9dcd",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/ScreenRecording_12-23-2026 02-40-46_1.MP4",
+                "name": "ScreenRecording_12-23-2026 02-40-46_1.MP4",
+                "node_uuid": "b80b2876-5b08-4a0f-aefb-96921fc6deae",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818530883.397779_147211796838085.MP4",
+                "name": "818530883.397779_147211796838085.MP4",
+                "node_uuid": "29d06101-d28a-4ed8-a537-8dceba83d88b",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/VID_20261109_114627_317.mp4",
+                "name": "VID_317.mp4",
+                "node_uuid": "3af14e4f-4601-4fc7-9d44-06c9db5a833a",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818531649.875642_148661796838852.MP4",
+                "name": "818531649.875642_148661796838852.MP4",
+                "node_uuid": "0a2df4de-9224-43f0-a7a8-90d1d5336622",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818551690.45151_589081796858892.MP4",
+                "name": "818551690.45151_589081796858892.MP4",
+                "node_uuid": "8718e41d-5ec7-4868-bf92-ce95186ea9a8",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818533792.862391_326821796840995.MP4",
+                "name": "818533792.862391_326821796840995.MP4",
+                "node_uuid": "b5cc9ed2-1c0c-43c4-890d-c85a54d21a11",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/IMG_4333 copy.jpg",
+                "name": "IMG_4333 copy.jpg",
+                "node_uuid": "9d94d5f1-2065-45d4-88ae-b08e82592cf1",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818532466.729292_255691796839669.MP4",
+                "name": "818532466.729292_255691796839669.MP4",
+                "node_uuid": "dd706ed4-6f90-432c-8ecb-1b318125f7b9",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818551608.538782_542241796858811.MP4",
+                "name": "818551608.538782_542241796858811.MP4",
+                "node_uuid": "5a22179a-a066-418d-9f2b-4eebb80d2fa2",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818550438.724841_53141796857648.MP4",
+                "name": "818550438.724841_53141796857648.MP4",
+                "node_uuid": "ccc40fae-3036-4b89-ac7a-2a7a63878910",
+                "parent_uuid": "",
+                "type": "Footage"
+            },
+            {
+                "media_card_uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818530788.049214_146581796837990.MP4",
+                "name": "818530788.049214_146581796837990.MP4",
+                "node_uuid": "a22ff7b1-4224-4364-9dfb-2d7f4a04d3ab",
+                "parent_uuid": "",
+                "type": "Footage"
+            }
+        ],
+        "root_uuids": [
+            "cec1bc79-d230-4b28-8883-847c22ce29e9",
+            "f199e9ab-81b0-4fc0-8e45-282ce7112f32",
+            "1e8aa765-3390-4873-b7ae-78d07bef18ed",
+            "9a81f71a-4cc4-4354-8ee1-3fba80d23ed2",
+            "8dffb01d-c062-41cc-8161-b6db36fc8f4d",
+            "50fc0460-5f63-4fa4-9b8d-06308202f336",
+            "53adfdb5-005d-4f7f-b5ff-0d56cb6aaeb5",
+            "a22ff7b1-4224-4364-9dfb-2d7f4a04d3ab",
+            "29d06101-d28a-4ed8-a537-8dceba83d88b",
+            "b1dc7c38-2f9f-4538-adfe-bfa6ae399a74",
+            "efcc82f8-8001-4dec-9807-da41348557af",
+            "0a2df4de-9224-43f0-a7a8-90d1d5336622",
+            "44453d8f-27eb-4239-bc0c-9d93f771b348",
+            "0a26ed8a-6b05-43ae-8952-693d6de507ed",
+            "f239edf9-8abc-4d6b-a7c0-5edcb57f265f",
+            "dd706ed4-6f90-432c-8ecb-1b318125f7b9",
+            "d38d0269-1da1-4b29-8478-25942229b933",
+            "407b8628-e06c-4d25-b32f-eeee3f023b86",
+            "dca2e5fd-4500-4dfe-bde0-f9e950f1bb83",
+            "b5cc9ed2-1c0c-43c4-890d-c85a54d21a11",
+            "4729acba-74c3-494b-9e1c-8bbe1ba32d31",
+            "c3ebfdfc-abbf-48a9-b9b1-ed783683c5c7",
+            "a8c18459-8260-4da3-827c-d57358e51611",
+            "e1a5374b-fcf7-47a7-aab6-f9984a03e013",
+            "42541e30-1ac0-4bf2-bbf0-2bb5abda9dcd",
+            "ccc40fae-3036-4b89-ac7a-2a7a63878910",
+            "6d257433-7129-49da-948e-7b2b55c736e4",
+            "1cb52a13-3fcf-4072-891b-bd6fac634640",
+            "db159f0e-8f35-4dbf-9296-c712ce289194",
+            "976ec0d7-bff2-4bc8-87d3-889c7370c240",
+            "1e98cec7-85c0-40da-b8e5-e8fc56910e94",
+            "200bf33b-9f6c-492d-8098-88850def6273",
+            "5a22179a-a066-418d-9f2b-4eebb80d2fa2",
+            "8718e41d-5ec7-4868-bf92-ce95186ea9a8",
+            "bb01860c-c2a8-4624-8d26-f64e9ec680c6",
+            "87b09b7a-d09e-4b82-8828-07c462880d20",
+            "5e90d9d8-a429-4c5c-839c-e3cb45cf1cee",
+            "5d04185f-b293-4c32-927b-d89b25b3931e",
+            "9d94d5f1-2065-45d4-88ae-b08e82592cf1",
+            "c5d87e66-aefa-4e5f-a5b3-0b08e5d53df6",
+            "61777910-e2d8-46b2-8c5a-38a2d5d9d3ad",
+            "3af14e4f-4601-4fc7-9d44-06c9db5a833a",
+            "b80b2876-5b08-4a0f-aefb-96921fc6deae"
+        ],
+        "version": 1
+    },
+    "media_card_snapshots": {
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/VID_20261109_103951_278.mp4": {
+            "create_time": "2026-11-09T10:39:51",
+            "display_name": "VID_278.mp4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/VID_20261109_103951_278.mp4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/VID_20261109_114627_317.mp4": {
+            "create_time": "2026-11-09T11:46:27",
+            "display_name": "VID_317.mp4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/VID_20261109_114627_317.mp4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818475620.957223_982021796782823.MP4": {
+            "create_time": "2026-12-09T02:20:23",
+            "display_name": "818475620.957223_982021796782823.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818475620.957223_982021796782823.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818510289.511234_79401796817492.MP4": {
+            "create_time": "2026-12-09T11:58:12",
+            "display_name": "818510289.511234_79401796817492.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818510289.511234_79401796817492.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818521734.761966_37821796828937.MP4": {
+            "create_time": "2026-12-09T15:08:57",
+            "display_name": "818521734.761966_37821796828937.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818521734.761966_37821796828937.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818521983.909607_144621796829186.MP4": {
+            "create_time": "2026-12-09T15:13:06",
+            "display_name": "818521983.909607_144621796829186.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818521983.909607_144621796829186.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818522441.222323_145381796829643.MP4": {
+            "create_time": "2026-12-09T15:20:43",
+            "display_name": "818522441.222323_145381796829643.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818522441.222323_145381796829643.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818523011.647008_145841796830213.MP4": {
+            "create_time": "2026-12-09T15:30:13",
+            "display_name": "818523011.647008_145841796830213.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818523011.647008_145841796830213.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818530788.049214_146581796837990.MP4": {
+            "create_time": "2026-12-09T17:39:50",
+            "display_name": "818530788.049214_146581796837990.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818530788.049214_146581796837990.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818530883.397779_147211796838085.MP4": {
+            "create_time": "2026-12-09T17:41:25",
+            "display_name": "818530883.397779_147211796838085.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818530883.397779_147211796838085.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818531089.050962_147671796838291.MP4": {
+            "create_time": "2026-12-09T17:44:51",
+            "display_name": "818531089.050962_147671796838291.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818531089.050962_147671796838291.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818531316.631787_148111796838519.MP4": {
+            "create_time": "2026-12-09T17:48:39",
+            "display_name": "818531316.631787_148111796838519.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818531316.631787_148111796838519.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818531649.875642_148661796838852.MP4": {
+            "create_time": "2026-12-09T17:54:12",
+            "display_name": "818531649.875642_148661796838852.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818531649.875642_148661796838852.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818531841.127526_184221796839043.MP4": {
+            "create_time": "2026-12-09T17:57:23",
+            "display_name": "818531841.127526_184221796839043.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818531841.127526_184221796839043.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818531962.14555_219661796839164.MP4": {
+            "create_time": "2026-12-09T17:59:24",
+            "display_name": "818531962.14555_219661796839164.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818531962.14555_219661796839164.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818532358.742677_220231796839561.MP4": {
+            "create_time": "2026-12-09T18:06:01",
+            "display_name": "818532358.742677_220231796839561.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818532358.742677_220231796839561.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818532466.729292_255691796839669.MP4": {
+            "create_time": "2026-12-09T18:07:49",
+            "display_name": "818532466.729292_255691796839669.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818532466.729292_255691796839669.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818532752.948593_256221796839955.MP4": {
+            "create_time": "2026-12-09T18:12:35",
+            "display_name": "818532752.948593_256221796839955.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818532752.948593_256221796839955.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818532855.56408_256541796840058.MP4": {
+            "create_time": "2026-12-09T18:14:18",
+            "display_name": "818532855.56408_256541796840058.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818532855.56408_256541796840058.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818532970.313343_291691796840172.MP4": {
+            "create_time": "2026-12-09T18:16:12",
+            "display_name": "818532970.313343_291691796840172.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818532970.313343_291691796840172.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818533792.862391_326821796840995.MP4": {
+            "create_time": "2026-12-09T18:29:55",
+            "display_name": "818533792.862391_326821796840995.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818533792.862391_326821796840995.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818533905.216025_361911796841107.MP4": {
+            "create_time": "2026-12-09T18:31:47",
+            "display_name": "818533905.216025_361911796841107.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818533905.216025_361911796841107.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818534101.148676_362231796841304.MP4": {
+            "create_time": "2026-12-09T18:35:04",
+            "display_name": "818534101.148676_362231796841304.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818534101.148676_362231796841304.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818534313.451683_397261796841515.MP4": {
+            "create_time": "2026-12-09T18:38:35",
+            "display_name": "818534313.451683_397261796841515.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818534313.451683_397261796841515.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818534386.444341_397581796841588.MP4": {
+            "create_time": "2026-12-09T18:39:48",
+            "display_name": "818534386.444341_397581796841588.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818534386.444341_397581796841588.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818550049.536336_38171796857254.MP4": {
+            "create_time": "2026-12-09T23:00:54",
+            "display_name": "818550049.536336_38171796857254.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818550049.536336_38171796857254.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818550438.724841_53141796857648.MP4": {
+            "create_time": "2026-12-09T23:07:28",
+            "display_name": "818550438.724841_53141796857648.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818550438.724841_53141796857648.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818550534.300547_97001796857736.MP4": {
+            "create_time": "2026-12-09T23:08:56",
+            "display_name": "818550534.300547_97001796857736.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818550534.300547_97001796857736.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818550582.180202_175461796857784.MP4": {
+            "create_time": "2026-12-09T23:09:44",
+            "display_name": "818550582.180202_175461796857784.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818550582.180202_175461796857784.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818550918.392849_295731796858121.MP4": {
+            "create_time": "2026-12-09T23:15:21",
+            "display_name": "818550918.392849_295731796858121.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818550918.392849_295731796858121.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818551066.620031_315051796858269.MP4": {
+            "create_time": "2026-12-09T23:17:49",
+            "display_name": "818551066.620031_315051796858269.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818551066.620031_315051796858269.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818551190.406084_389411796858392.MP4": {
+            "create_time": "2026-12-09T23:19:52",
+            "display_name": "818551190.406084_389411796858392.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818551190.406084_389411796858392.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818551431.375451_460261796858633.MP4": {
+            "create_time": "2026-12-09T23:23:53",
+            "display_name": "818551431.375451_460261796858633.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818551431.375451_460261796858633.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818551608.538782_542241796858811.MP4": {
+            "create_time": "2026-12-09T23:26:51",
+            "display_name": "818551608.538782_542241796858811.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818551608.538782_542241796858811.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818551690.45151_589081796858892.MP4": {
+            "create_time": "2026-12-09T23:28:12",
+            "display_name": "818551690.45151_589081796858892.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818551690.45151_589081796858892.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818551907.42755_634601796859109.MP4": {
+            "create_time": "2026-12-09T23:31:49",
+            "display_name": "818551907.42755_634601796859109.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818551907.42755_634601796859109.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818551987.306073_675931796859189.MP4": {
+            "create_time": "2026-12-09T23:33:09",
+            "display_name": "818551987.306073_675931796859189.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818551987.306073_675931796859189.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818552055.347149_763481796859257.MP4": {
+            "create_time": "2026-12-09T23:34:17",
+            "display_name": "818552055.347149_763481796859257.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818552055.347149_763481796859257.MP4"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/IMG_4328.MOV": {
+            "create_time": "2026-11-09T02:03:55",
+            "display_name": "IMG_4328.MOV",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/IMG_4328.MOV"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/IMG_4333 copy.jpg": {
+            "create_time": "2026-11-09T10:32:53",
+            "display_name": "IMG_4333 copy.jpg",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/IMG_4333 copy.jpg"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/IMG_5842.PNG": {
+            "create_time": "2026-12-23T00:58:50",
+            "display_name": "IMG_5842.PNG",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/IMG_5842.PNG"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/Pasted Graphic 5.png": {
+            "create_time": "2026-12-07T01:17:36",
+            "display_name": "Pasted Graphic 5.png",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/Pasted Graphic 5.png"
+        },
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/ScreenRecording_12-23-2026 02-40-46_1.MP4": {
+            "create_time": "2026-12-23T02:40:46",
+            "display_name": "ScreenRecording_12-23-2026 02-40-46_1.MP4",
+            "is_dng_group": false,
+            "is_photo_group": false,
+            "remark_name": "",
+            "source": "local",
+            "uuid": "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/ScreenRecording_12-23-2026 02-40-46_1.MP4"
+        }
+    },
+    "tab_media_uuids": [
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/IMG_4333 copy.jpg",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818531841.127526_184221796839043.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818551690.45151_589081796858892.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818530883.397779_147211796838085.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818550534.300547_97001796857736.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818532970.313343_291691796840172.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818550049.536336_38171796857254.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818521734.761966_37821796828937.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/Pasted Graphic 5.png",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818531649.875642_148661796838852.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818534101.148676_362231796841304.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818551907.42755_634601796859109.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818550918.392849_295731796858121.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/VID_20261109_103951_278.mp4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/IMG_4328.MOV",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818551987.306073_675931796859189.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818551066.620031_315051796858269.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/VID_20261109_114627_317.mp4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818523011.647008_145841796830213.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818530788.049214_146581796837990.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818550582.180202_175461796857784.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818551431.375451_460261796858633.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/IMG_5842.PNG",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818521983.909607_144621796829186.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818534313.451683_397261796841515.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818522441.222323_145381796829643.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818531089.050962_147671796838291.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818532358.742677_220231796839561.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818531316.631787_148111796838519.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818532855.56408_256541796840058.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818475620.957223_982021796782823.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818532466.729292_255691796839669.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818533905.216025_361911796841107.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818551190.406084_389411796858392.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818552055.347149_763481796859257.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818510289.511234_79401796817492.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818532752.948593_256221796839955.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/ScreenRecording_12-23-2026 02-40-46_1.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818550438.724841_53141796857648.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818551608.538782_542241796858811.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818534386.444341_397581796841588.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818531962.14555_219661796839164.MP4",
+        "/Volumes/LaCie/2026/November - Indonesia/125 - Siladen Resort Bunaken North Sulawesi - Lekuan 1 (Turtle City)/media/818533792.862391_326821796840995.MP4"
+    ],
+    "version": 1
+}
